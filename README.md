@@ -37,3 +37,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-13172
 
 [Square-lattice polygon counting in square-root exponential time](PC-13172/README.md). The polynomial-time question remains open.
+
+## PC-9734
+
+[Uniform subexponential Thomson search](PC-9734/README.md). Additive error below one. The polynomial-time question remains open.

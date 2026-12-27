@@ -1,0 +1,3 @@
+Separation, mesh, error checks passed for 4096 sizes
+All 2049 sweep boundaries checked at m=1024
+Exact weighted moment contraction equals direct degree-12 sum
