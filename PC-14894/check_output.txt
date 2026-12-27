@@ -1,0 +1,3 @@
+11 Taylor leaves 77 lower millionths 736541
+13 Taylor leaves 82 lower millionths 753375
+Uniform defect exceeds 6409/2750000000 > 2/1000000

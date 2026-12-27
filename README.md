@@ -45,3 +45,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-1131
 
 [Subexponential sphere log-energy search](PC-1131/README.md). Rounded complex moments, additive error below one. The polynomial-time target remains open.
+
+## PC-14894
+
+[Twelve-point Riesz defect on 0.992 through 1.020](PC-14894/README.md). Extension of the interval in #9350.
