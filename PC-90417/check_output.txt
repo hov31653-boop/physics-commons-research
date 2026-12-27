@@ -1,0 +1,3 @@
+even 18 positive definite after subtracting 1/1024 times I
+odd 15 positive definite after subtracting 1/8192 times I
+All 105 coefficient residuals vanish.

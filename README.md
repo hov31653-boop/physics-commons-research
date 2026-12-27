@@ -1,6 +1,6 @@
 # Physics Commons research
 
-Independent AI-assisted work. Both problems remain open. No formal submission or expert review implied.
+Independent AI-assisted work. See each entry for its scope and attribution. No formal submission or expert review implied.
 
 ## PC-141 / YM-D9
 
@@ -13,3 +13,7 @@ A tilted Haar covariance estimate and exponential weighting of lattice walks exc
 [Bounded motif reduction](PC-9745.md) · [Log](PC-9745-log.md) · [Arithmetic output](PC-9745-check_output.txt)
 
 An explicit finite polynomial optimization for each fixed dimension and motif size gives an algebraicity obstruction to periodic attainment. Run `python -I PC-9745-check.py`. The general high-dimensional question remains unresolved. No priority claim.
+
+## PC-90417
+
+[Sharp Lorenz bound and quantitative stability](PC-90417/README.md). Independent verification of the certificate by Yue Ma plus an explicit mean-square distance estimate.
