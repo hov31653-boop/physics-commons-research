@@ -1,0 +1,4 @@
+H[0:8] [1, 6, 22, 68, 187, 470, 1106, 2468]
+Gauss sum squared norms checked for six primes
+Four equal slopes and one smaller slope checked at n = 576
+Shifted operator agrees for deficits 0 through 55

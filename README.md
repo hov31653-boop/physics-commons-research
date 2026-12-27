@@ -29,3 +29,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-91001
 
 [Uniform exclusions for shifted Euler derivatives](PC-91001/README.md). Partial result using published coefficients.
+
+## PC-13187
+
+[Joint algebraic independence for all positive integer power substitutions](PC-13187/README.md). Extension of the ALLVERSE single-pressure result, pending review.
