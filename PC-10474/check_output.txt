@@ -1,0 +1,16 @@
+patterns 131 stabilizer dimensions [5, 12, 15, 26, 16]
+entry types (join size, power, parameter flag) [((1, 2, 0), 1), ((1, 3, 0), 596), ((1, 3, 1), 18), ((1, 4, 0), 5472), ((1, 5, 0), 6672), ((2, 4, 0), 34), ((2, 5, 0), 1080), ((2, 6, 0), 2760), ((3, 6, 0), 72), ((3, 7, 0), 432), ((4, 8, 0), 24)]
+small case 2 2 passed
+small case 3 1 passed
+small case 4 4 passed
+dimension 5 endpoint 1 positive 45 nonnegative 155
+dimension 12 endpoint 1 positive 160 nonnegative 876
+dimension 15 endpoint 1 positive 255 nonnegative 1365
+dimension 26 endpoint 1 positive 569 nonnegative 4082
+dimension 16 endpoint 1 positive 343 nonnegative 1552
+dimension 5 endpoint d positive 45 nonnegative 155
+dimension 12 endpoint d positive 160 nonnegative 876
+dimension 15 endpoint d positive 255 nonnegative 1365
+dimension 26 endpoint d positive 569 nonnegative 4082
+dimension 16 endpoint d positive 343 nonnegative 1552
+all degree-eight compression checks passed

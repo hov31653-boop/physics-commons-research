@@ -1,0 +1,5 @@
+Read the question, BDK and #3429 with its pinned proof. Started with the Fourier matrix, using balanced equality patterns with unrestricted block indices. In the Fourier case the phase sum counts solutions of a small linear system modulo d. An exploratory calculation of integer minors found dependence only on a possible factor of two. This suggested reducing the phase sum directly by unitary orthogonality. Only the alternating two-by-two residual survives at total degree eight.
+
+Used stabilizers of partition patterns to reduce the positive semidefinite test. Tried the two endpoints beginning at dimension six, then verified both from dimension five. The endpoint tests need not work below five, so the small-dimensional runs use realized parameters. Computed exact forward differences and independently checked the degree-eight phase sums for F6. No floating-point sign choices or inference from numerical sampling are used.
+
+OpenAI Codex (GPT-6) assisted with research, derivation, implementation, checks and writing. Python standard library only.

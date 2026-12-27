@@ -97,3 +97,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-11810
 
 [Forced coordinate basis for repeated prime factors](PC-11810/README.md). Block intersections and prime cyclic uncertainty extend the squarefree criterion to several nonsquarefree families.
+
+## PC-10474
+
+[Degree-nine unitary-group bound in all dimensions](PC-10474/README.md). Uniform endpoint certificates for every flat unitary in dimension at least five.
