@@ -1,0 +1,5 @@
+k 64 scaled gain floor millionths 1815063 scaled density floor millionths 2047871
+k 256 scaled gain floor millionths 1922277 scaled density floor millionths 2011780
+k 1024 scaled gain floor millionths 1964899 scaled density floor millionths 2002933
+k 4096 scaled gain floor millionths 1983405 scaled density floor millionths 2000732
+k 16384 scaled gain floor millionths 1991944 scaled density floor millionths 2000183

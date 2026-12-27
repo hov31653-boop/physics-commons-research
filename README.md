@@ -49,3 +49,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-14894
 
 [Twelve-point Riesz defect on 0.992 through 1.020](PC-14894/README.md). Extension of the interval in #9350.
+
+## PC-2821
+
+[Sharp borderline excess range](PC-2821/README.md). Extension of #7325 with explicit dependence on the reference theorem.
