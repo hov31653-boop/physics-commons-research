@@ -1,0 +1,1 @@
+Read #8971 and the pinned proof and theta.json. Discarded a logarithm separation idea already covered there. Observed that shifting every positive derivative multiplies coefficient n by n^s. Chose primes exceeding 26 with nested periods. Ran python -I check.py across 2016 family and residue pairs. Two cases required the second prime, both for d=2, r=1, h=8. Both passed.

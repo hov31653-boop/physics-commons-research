@@ -25,3 +25,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-13185
 
 [Multiplicative independence of Ising derivatives](PC-13185/README.md). Partial, conditional on published coefficients.
+
+## PC-91001
+
+[Uniform exclusions for shifted Euler derivatives](PC-91001/README.md). Partial result using published coefficients.
