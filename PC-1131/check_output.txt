@@ -1,0 +1,3 @@
+512 exact chord checks passed
+Two merge levels, five rounding nodes and ten complex orders passed
+Mesh and total surrogate error inequalities passed for 4096 sizes

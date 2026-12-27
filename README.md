@@ -41,3 +41,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-9734
 
 [Uniform subexponential Thomson search](PC-9734/README.md). Additive error below one. The polynomial-time question remains open.
+
+## PC-1131
+
+[Subexponential sphere log-energy search](PC-1131/README.md). Rounded complex moments, additive error below one. The polynomial-time target remains open.
