@@ -53,3 +53,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-2821
 
 [Sharp borderline excess range](PC-2821/README.md). Extension of #7325 with explicit dependence on the reference theorem.
+
+## PC-13171
+
+[Rank obstruction for paired boundary queries](PC-13171/README.md). Restricted to bilinear encoding. No unrestricted complexity lower bound.

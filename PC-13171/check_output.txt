@@ -1,0 +1,3 @@
+12 width-one checks passed
+12 determinant checks passed
+n=9, H=1 middle matrix rank modulo 101: 81
