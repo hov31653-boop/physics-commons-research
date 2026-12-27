@@ -1,0 +1,5 @@
+weighted degrees [Fraction(19, 1), Fraction(685, 36), Fraction(685, 36), Fraction(685, 36)]
+q, D 137/144 342
+display only 1.2633272087952834e-100 2.0978419001949078e-26
+rank factor to power 48 < 3/4, diagonal margin = 12/5
+packing checks passed, exponent per BN = 13321/3072
