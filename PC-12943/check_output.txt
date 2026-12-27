@@ -1,0 +1,10 @@
+Roots 72 positive 36 highest (1, 2, 3, 2, 1, 2)
+k=0 1 polytopes, largest squared norm 27648/15625
+k=1 1 polytopes, largest squared norm 1330009/750000
+k=2 1 polytopes, largest squared norm 995353/500000
+k=3 1 polytopes, largest squared norm 995353/500000
+k=4 2 polytopes, largest squared norm 74990531/37500000
+k=5 nonclique 1 polytopes, largest squared norm 74990531/37500000
+k=5 clique, sum cap 7 2 polytopes, largest squared norm 1778357/937500
+arbitrary clique with theta, sum cap 57/10 30 polytopes, largest squared norm 153283849/78125000
+Six-vector lower square 5041/4 upper 1260

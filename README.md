@@ -57,3 +57,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-13171
 
 [Rank obstruction for paired boundary queries](PC-13171/README.md). Restricted to bilinear encoding. No unrestricted complexity lower bound.
+
+## PC-12943
+
+[Five-deletion stability near E6](PC-12943/README.md). Local obstruction for hypothetical 73-point codes.
