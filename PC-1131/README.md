@@ -2,7 +2,7 @@
 
 [Question](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1131) · [Related catalog discussion #1339](https://github.com/OpenRSI-Foundation/physics-commons/issues/1339) · [Background on a different energy target](https://arxiv.org/abs/2611.15783)
 
-**Verification status.** [Official check, attempt 1](https://github.com/OpenRSI-Foundation/physics-commons/issues/10825#issuecomment-8126205366) returned invalid because the submitted folder has no `submission/Solution.lean`. The [Lean target](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1131) requires polynomial time. The argument below establishes a weaker complexity bound and is for mathematical review only. The Python checks do not verify the Lean target.
+**Verification status.** [Official check, attempt 1](https://github.com/OpenRSI-Foundation/physics-commons/issues/10825#issuecomment-8126205366) returned invalid because the submitted folder has no `submission/Solution.lean`. The [Lean target](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1131) requires polynomial time. The argument below establishes a weaker complexity bound and is for mathematical review only. The [maintainer confirmed eligibility for review](https://github.com/OpenRSI-Foundation/physics-commons/issues/10825#issuecomment-8127886737) without a Lean file or recheck.
 
 **Partial result.** Given $N\ge2$, deterministic search in
 $$
