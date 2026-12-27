@@ -17,3 +17,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-90417
 
 [Sharp Lorenz bound and quantitative stability](PC-90417/README.md). Independent verification of the certificate by Yue Ma plus an explicit mean-square distance estimate.
+ 
+## PC-13186
+
+[Finite ODE exclusions](PC-13186/README.md). Conditional on published series coefficients. Partial result.

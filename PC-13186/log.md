@@ -1,0 +1,1 @@
+Checked the founding entry, contribution index and issue search for PC-13186. Read Table I of hep-lat/0209002. Extracted the 23 even entries and used separate parity blocks with the first unknown power N+2. Ran python -I check.py. The 26, 38 and 46 cutoffs yielded 7, 8 and 11 maximal rectangles. The finite rank test cannot handle unbounded order or degree.
