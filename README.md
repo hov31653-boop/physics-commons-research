@@ -33,3 +33,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-13187
 
 [Joint algebraic independence for all positive integer power substitutions](PC-13187/README.md). Extension of the ALLVERSE single-pressure result, pending review.
+
+## PC-13172
+
+[Square-lattice polygon counting in square-root exponential time](PC-13172/README.md). The polynomial-time question remains open.
