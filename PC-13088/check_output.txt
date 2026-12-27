@@ -1,0 +1,6 @@
+sites 3 trees 4 patterns 4 even patterns 4
+sites 5 trees 66 patterns 26 even patterns 16
+sites 7 trees 2318 patterns 120 even patterns 64
+sites 7 trees 2304 patterns 113 even patterns 64
+three-site augmented rank 26 of 27
+five-site assignments 32768 tight 6144 nonzero minors 26524

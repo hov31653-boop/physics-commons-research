@@ -73,3 +73,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-7276
 
 [Eleven full-correlation orbits](PC-7276/README.md). Exhaustive classification of the zero-marginal-coefficient sector and exact agreement with the published four-by-six archive.
+
+## PC-13088
+
+[Minimum-size qubit UPBs and Bell facets](PC-13088/README.md). A determinant argument gives exponential codimension for every matching pattern at odd n of at least five.
