@@ -1,0 +1,15 @@
+edges 8834
+cover cost 281917934 min coverage 1000000 moved 561
+rank, strict lower bound in millionths
+1 21229
+2 15942
+3 12216
+5 8104
+11 5578
+26 4058
+51 2877
+101 1743
+201 754
+251 519
+561 519
+sum lower bound in millionths 676933

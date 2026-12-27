@@ -65,3 +65,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-90122
 
 [20-orbit integer near miss in dimension 16](PC-90122/README.md). Smaller maximum cosine than #3605, with more pairs over one half.
+
+## PC-90124
+
+[Displacement bounds for 842 points](PC-90124/README.md). Degree-controlled weights and a fractional clique cover around the code of #3485.
