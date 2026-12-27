@@ -101,3 +101,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-10474
 
 [Degree-nine unitary-group bound in all dimensions](PC-10474/README.md). Uniform endpoint certificates for every flat unitary in dimension at least five.
+
+## PC-5143
+
+[Prime-power descent for phased Fourier quintuples](PC-5143/README.md). Enlarging the twelfth-root phases by arbitrary prime powers with primes at least eleven produces no new normalized quintuples on the common Fourier table of C6 × C2.

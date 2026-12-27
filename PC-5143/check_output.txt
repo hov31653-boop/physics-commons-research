@@ -1,0 +1,4 @@
+regular triples with distinct nonzero differences, including r: 720
+surviving both projection tests: 0
+A autocorrelations OK, absolute minor 20061226008576 = 2^22 * 3^14
+B autocorrelations OK, absolute minor 53496602689536 = 2^25 * 3^13
