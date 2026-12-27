@@ -21,3 +21,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-13186
 
 [Finite ODE exclusions](PC-13186/README.md). Conditional on published series coefficients. Partial result.
+
+## PC-13185
+
+[Multiplicative independence of Ising derivatives](PC-13185/README.md). Partial, conditional on published coefficients.

@@ -1,0 +1,1 @@
+Read the founding record and searched official issues. Reused Table I from hep-lat/0209002. Switched from bounded linear equations to logarithmic derivatives of units to remove exponent bounds. Ran python -I check.py twice, adding a rational power-series cross-check after modular elimination. Both square determinants were nonzero. No independent lattice enumeration.
