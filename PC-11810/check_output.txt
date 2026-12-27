@@ -1,0 +1,12 @@
+three-subsets of Z/6 containing zero 10 without unique difference [(0, 2, 4)]
+p 13 q 5 normalized supports tested 232
+p 29 q 7 normalized supports tested 101584
+p 31 q 7 normalized supports tested 146596
+p 37 q 7 normalized supports tested 384168
+p 41 q 7 normalized supports tested 667928
+p 43 q 7 normalized supports tested 862190
+p 47 q 7 normalized supports tested 1385980
+p 53 q 7 normalized supports tested 2621112
+p 59 q 7 normalized supports tested 4613030
+p 61 q 7 normalized supports tested 5495792
+partition budget inequalities verified on sample prime pairs

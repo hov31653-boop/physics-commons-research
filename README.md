@@ -93,3 +93,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-10477
 
 [Real MUB symmetries preserving every basis](PC-10477/README.md). The order of the projective kernel is at most the two-part of the dimension in all remaining candidate dimensions.
+
+## PC-11810
+
+[Forced coordinate basis for repeated prime factors](PC-11810/README.md). Block intersections and prime cyclic uncertainty extend the squarefree criterion to several nonsquarefree families.
