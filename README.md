@@ -85,3 +85,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-15825
 
 [Five qutrit probes beat all tight frames](PC-15825/README.md). Exact optimum in the tight class, an algebraic non-tight improvement and the tight benchmark for N = d + 2.
+
+## PC-6347
+
+[Complete quaternionic MUBs in every power of two](PC-6347/README.md). Includes an explicit 17-basis construction in dimension eight and a converse under within-basis transitivity.

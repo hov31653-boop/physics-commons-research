@@ -1,0 +1,7 @@
+dimension 2 delta 2 singular blocks 5 covered nonzero labels 5
+dimension 4 delta 1 singular blocks 9 covered nonzero labels 27
+dimension 8 delta 8 singular blocks 17 covered nonzero labels 119
+dimension 16 delta 1 singular blocks 33 covered nonzero labels 495
+dimension 32 delta 32 singular blocks 65 covered nonzero labels 2015
+dimension 64 delta 1 singular blocks 129 covered nonzero labels 8127
+dimension 128 delta 32 singular blocks 257 covered nonzero labels 32639

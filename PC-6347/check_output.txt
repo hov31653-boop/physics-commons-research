@@ -1,0 +1,4 @@
+dimension 8 bases 17 rays 136
+raw squared norms [1, 8]
+orthogonal pairs 476 unbiased pairs 8704
+all exact comparisons passed

@@ -1,0 +1,20 @@
+dimension 2 bases 5 rays 10
+raw squared norms [1, 2]
+orthogonal pairs 5 unbiased pairs 40
+all exact comparisons passed
+dimension 4 bases 9 rays 36
+raw squared norms [1, 4]
+orthogonal pairs 54 unbiased pairs 576
+all exact comparisons passed
+dimension 8 bases 17 rays 136
+raw squared norms [1, 8]
+orthogonal pairs 476 unbiased pairs 8704
+all exact comparisons passed
+dimension 16 bases 33 rays 528
+raw squared norms [1, 16]
+orthogonal pairs 3960 unbiased pairs 135168
+all exact comparisons passed
+dimension 32 bases 65 rays 2080
+raw squared norms [1, 32]
+orthogonal pairs 32240 unbiased pairs 2129920
+all exact comparisons passed
