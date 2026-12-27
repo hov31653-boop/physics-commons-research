@@ -1,0 +1,35 @@
+archive 9b17d5f47f93b4b539f4e01a730a5074d3f9ef948b9a9a8d65aefc8e12229494
+row 2 settings 2 bound 2
+row 55 settings 5 bound 6
+row 188 settings 4 bound 6
+row 318 settings 5 bound 8
+row 10713 settings 5 bound 10
+row 10822 settings 6 bound 10
+row 14864 settings 5 bound 10
+row 15419 settings 6 bound 10
+row 15443 settings 6 bound 10
+row 35474 settings 4 bound 10
+row 224493 settings 6 bound 10
+total 4327233
+basic supports Counter({'tried': 57200, 4: 5, 2: 4, 7: 4, 6: 4, 3: 3, 5: 2, 8: 2, 1: 2}) ray configurations Counter({4: 5, 2: 4, 6: 4, 7: 4, 3: 3, 1: 2, 5: 2, 8: 2})
+columns 8 candidates 2 correlation and full facets 2 2
+columns 7 candidates 8 correlation and full facets 3 3
+columns 6 candidates 25 correlation and full facets 4 4
+columns 5 candidates 52 correlation and full facets 4 4
+columns 4 candidates 56 correlation and full facets 2 2
+columns 3 candidates 25 correlation and full facets 0 0
+columns 2 candidates 12 correlation and full facets 1 1
+columns 1 candidates 4 correlation and full facets 1 0
+4 by 6 zero-marginal orbits 11
+2 2 2 512
+55 5 6 160
+188 4 6 192
+318 5 8 128
+10713 5 10 104
+10822 6 10 80
+14864 5 10 96
+15419 6 10 88
+15443 6 10 76
+35474 4 10 128
+224493 6 10 64
+exact orbit match

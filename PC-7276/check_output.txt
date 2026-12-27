@@ -1,0 +1,21 @@
+basic supports Counter({'tried': 57200, 4: 5, 2: 4, 7: 4, 6: 4, 3: 3, 5: 2, 8: 2, 1: 2}) ray configurations Counter({4: 5, 2: 4, 6: 4, 7: 4, 3: 3, 1: 2, 5: 2, 8: 2})
+columns 8 candidates 2 correlation and full facets 2 2
+columns 7 candidates 8 correlation and full facets 3 3
+columns 6 candidates 25 correlation and full facets 4 4
+columns 5 candidates 52 correlation and full facets 4 4
+columns 4 candidates 56 correlation and full facets 2 2
+columns 3 candidates 25 correlation and full facets 0 0
+columns 2 candidates 12 correlation and full facets 1 1
+columns 1 candidates 4 correlation and full facets 1 0
+4 by 6 zero-marginal orbits 11
+bound 2 tight 512 columns ((0, 0, 1, -1), (0, 0, 1, 1))
+bound 6 tight 160 columns ((0, 0, 1, -1), (0, 1, -1, 0), (0, 1, 0, -1), (1, -1, -1, -1), (1, 1, 1, 1))
+bound 6 tight 192 columns ((0, 0, 1, -1), (0, 2, -1, -1), (1, -1, -1, -1), (1, 1, 1, 1))
+bound 8 tight 128 columns ((0, 0, 2, -2), (1, -1, -1, -1), (1, -1, 1, 1), (1, 1, -1, -1), (1, 1, 1, 1))
+bound 10 tight 80 columns ((0, 0, 1, -1), (0, 1, -1, 0), (1, -1, -1, 1), (1, -1, 1, 1), (2, -1, -1, -2), (2, 2, 1, 1))
+bound 10 tight 76 columns ((0, 0, 1, -1), (1, -2, -2, -1), (1, -1, 1, -1), (1, -1, 1, 1), (1, 1, -1, -1), (2, 1, 0, 1))
+bound 10 tight 88 columns ((0, 0, 1, -1), (1, -2, -2, -1), (1, -1, 1, -1), (1, 1, -1, -1), (1, 1, 0, 0), (2, -1, 1, 2))
+bound 10 tight 104 columns ((0, 0, 1, -1), (1, -2, -2, -1), (1, -1, 1, -1), (2, -1, 1, 2), (2, 2, -1, -1))
+bound 10 tight 64 columns ((0, 1, -2, -1), (1, -1, -1, -1), (1, -1, -1, 1), (1, -1, 1, -1), (1, 1, 1, -1), (2, 1, 0, 1))
+bound 10 tight 96 columns ((0, 1, -2, -1), (1, -1, -1, -1), (1, -1, 1, -1), (2, -1, -1, 2), (2, 2, 1, -1))
+bound 10 tight 128 columns ((1, -2, -2, -1), (1, -1, 2, -2), (2, -1, 1, 2), (2, 2, -1, -1))

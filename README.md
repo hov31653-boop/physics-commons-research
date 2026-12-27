@@ -69,3 +69,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-90124
 
 [Displacement bounds for 842 points](PC-90124/README.md). Degree-controlled weights and a fractional clique cover around the code of #3485.
+
+## PC-7276
+
+[Eleven full-correlation orbits](PC-7276/README.md). Exhaustive classification of the zero-marginal-coefficient sector and exact agreement with the published four-by-six archive.
