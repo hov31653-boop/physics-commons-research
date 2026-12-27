@@ -1,0 +1,6 @@
+simple spectrum (fixed bases, squared local trace) [(1, Fraction(0, 1))]
+reflection fixed bases 4 fixed rays 12
+V4 orbit patterns [] order-nine orbits (1,3,9) [(1, 0, 1)]
+projected frame mass 1/3 squared overlap 1/4
+S3 invariant-line probabilities [(Fraction(2, 9), 54), (Fraction(1, 3), 9), (Fraction(5, 9), 27)]
+S3 paired-basis diagonal squares 1/10

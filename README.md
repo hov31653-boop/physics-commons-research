@@ -77,3 +77,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-13088
 
 [Minimum-size qubit UPBs and Bell facets](PC-13088/README.md). A determinant argument gives exponential codimension for every matching pattern at odd n of at least five.
+
+## PC-90148
+
+[One-sided local symmetry groups](PC-90148/README.md). Conditional restrictions on the two-qutrit problem and on product symmetries permuting the ten bases.
