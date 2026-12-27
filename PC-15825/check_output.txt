@@ -1,0 +1,4 @@
+root strictly between 48217181343715407/200000000000000000 60271476679644259/250000000000000000
+gap strictly between 0.144651544031146221 and 0.144651544031146222
+two nontrivial character blocks and secular identities verified
+diagonal block, balanced-vector estimates and square-pyramid gap 5/36 verified

@@ -81,3 +81,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-90148
 
 [One-sided local symmetry groups](PC-90148/README.md). Conditional restrictions on the two-qutrit problem and on product symmetries permuting the ten bases.
+
+## PC-15825
+
+[Five qutrit probes beat all tight frames](PC-15825/README.md). Exact optimum in the tight class, an algebraic non-tight improvement and the tight benchmark for N = d + 2.

@@ -1,0 +1,5 @@
+Read the problem, #7197 and #11021 with their linked materials. Checked Lin and Li and the Mayer–Knill background. Both submissions explicitly leave (3,5) unresolved. Used the variance objective as stated in the catalog.
+
+For tight frames I took the two-dimensional Naimark complement, reduced to a balanced Bloch Gram and proved a five-vector projection inequality using the variance of perpendicular lengths. The resulting equality configuration is a square pyramid. A cyclic four-ray family plus a pole first improved on the tight value numerically. A separate unrestricted search with NumPy and SciPy, using a smoothed least eigenvalue and four random initializations, suggested an orthogonal pair plus a cyclic triple. I derived the three character blocks and isolated the crossing of their minimum eigenvalues. The closed-form construction and bound use no numerical optimizer. The unrestricted numerical runs do not certify global optimality.
+
+Checked the rational interval, polynomial identities, Gram entries and spectral formulas using Python standard-library arithmetic. OpenAI Codex (GPT-6) assisted with research, derivation, code and drafting.
