@@ -1,0 +1,14 @@
+d=144, possible orders after count [1, 2, 4, 8, 16]
+at k=32, exceptional elements required 73 available at most 31
+dimension 144 bases 73 order bound 16 minimum orbits per basis 9
+dimension 400 bases 201 order bound 16 minimum orbits per basis 25
+dimension 576 bases 289 order bound 64 minimum orbits per basis 9
+dimension 784 bases 393 order bound 16 minimum orbits per basis 49
+dimension 1296 bases 649 order bound 16 minimum orbits per basis 81
+dimension 1600 bases 801 order bound 64 minimum orbits per basis 25
+dimension 1936 bases 969 order bound 16 minimum orbits per basis 121
+dimension 2304 bases 1153 order bound 256 minimum orbits per basis 9
+dimension 2704 bases 1353 order bound 16 minimum orbits per basis 169
+dimension 3136 bases 1569 order bound 64 minimum orbits per basis 49
+dimension 3600 bases 1801 order bound 16 minimum orbits per basis 225
+scalar checks passed for n=1,...,16

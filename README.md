@@ -89,3 +89,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-6347
 
 [Complete quaternionic MUBs in every power of two](PC-6347/README.md). Includes an explicit 17-basis construction in dimension eight and a converse under within-basis transitivity.
+
+## PC-10477
+
+[Real MUB symmetries preserving every basis](PC-10477/README.md). The order of the projective kernel is at most the two-part of the dimension in all remaining candidate dimensions.
