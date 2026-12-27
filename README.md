@@ -61,3 +61,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-12943
 
 [Five-deletion stability near E6](PC-12943/README.md). Local obstruction for hypothetical 73-point codes.
+
+## PC-90122
+
+[20-orbit integer near miss in dimension 16](PC-90122/README.md). Smaller maximum cosine than #3605, with more pairs over one half.

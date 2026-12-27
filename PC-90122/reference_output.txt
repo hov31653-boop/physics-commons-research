@@ -1,0 +1,6 @@
+file: outputs/PC-90122/vectors.txt
+vectors: 4321 in dimension 16, exact arithmetic in Q
+largest cosine: 0.505250027676121 (vectors 331 and 1995, numbered from 1)
+pairs with cosine above 1/2: 346080
+kissing arrangement: no
+result: not a kissing arrangement
