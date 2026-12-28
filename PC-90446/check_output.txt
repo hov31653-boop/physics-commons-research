@@ -1,0 +1,6 @@
+determinant interpolation grid: 2401 exact matches
+mode 2 sum for squared doubled cosine: (5, 0, 0, 0)
+classes, graphs, robustly connected, also triangle condition: 2 4 0 0
+classes, graphs, robustly connected, also triangle condition: 3 64 6 0
+classes, graphs, robustly connected, also triangle condition: 4 4096 774 0
+tensor contractions: 64 exact matches, nonzero: 15

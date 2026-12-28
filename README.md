@@ -105,3 +105,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-5143
 
 [Prime-power descent for phased Fourier quintuples](PC-5143/README.md). Enlarging the twelfth-root phases by arbitrary prime powers with primes at least eleven produces no new normalized quintuples on the common Fourier table of C6 × C2.
+
+## PC-90446
+
+[Five rank-two outcomes cannot be algebraically fourfold unbiased](PC-90446/README.md). Common real coordinates for quaternionic transitions reduce the five-outcome case to a contradiction on at most four vertices.
