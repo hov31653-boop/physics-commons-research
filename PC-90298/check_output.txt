@@ -1,0 +1,11 @@
+checks [246168, 261120, 510] independent diagonal generators 8
+direction 1 transverse F 3 pair-localized labels 12
+direction 2 transverse F 3 pair-localized labels 12
+direction 3 transverse F 2 pair-localized labels 12
+zero-compression labels covered 36
+triple rank >=11, no five, possible (ranks, total pair overlap)
+((3, 4, 4, 4), 0)
+((4, 4, 4, 4), 0)
+((4, 4, 4, 4), 1)
+((4, 4, 4, 4), 2)
+nine-cycle control 12 words, 351 nonidentity errors, 3 independent scalar checks, distance 3

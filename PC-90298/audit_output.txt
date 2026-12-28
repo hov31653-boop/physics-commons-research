@@ -1,0 +1,2 @@
+joint lines 256 check sign choices 8
+direct tests of neighbor, selectors and symmetric swap 768

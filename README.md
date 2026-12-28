@@ -141,3 +141,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-90177
 
 [At least 6,544 violations on the five-qubit elliptic Pauli quadric](PC-90177/README.md). The argument excludes the last two spectra at 6,543 using paired minor divisibility and changes of measurement basis. The upper bound remains 7,087.
+
+## PC-90298
+
+[Sharp dimension bound with three scalar Pauli checks](PC-90298/README.md). A proposed exclusion of the remaining three-check pattern gives a maximum of 12 for this subclass. The unrestricted nine-qubit distance-three problem remains open.
