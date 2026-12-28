@@ -137,3 +137,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-5142
 
 [Strong unextendibility for a family of Zauner triples in dimension ten](PC-5142/README.md). The result covers all Gaussian rational unit phases and leaves at most 43,560 algebraic parameter values to examine in the family.
+
+## PC-90177
+
+[At least 6,544 violations on the five-qubit elliptic Pauli quadric](PC-90177/README.md). The argument excludes the last two spectra at 6,543 using paired minor divisibility and changes of measurement basis. The upper bound remains 7,087.
