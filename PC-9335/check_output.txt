@@ -1,0 +1,8 @@
+reduced Latin squares, normalized pairs, split: 56 18 [6, 6, 6]
+support, gauge, relabeling and one-cell controls passed
+order 9, size 3 blocks: 6561 coefficient matches, 729 nonzero
+corner representative round trips: 12
+phase order, orbits per support, total: 1 1 3
+phase order, orbits per support, total: 2 10 30
+phase order, orbits per support, total: 3 97 291
+phase order, orbits per support, total: 5 4129 12387

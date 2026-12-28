@@ -121,3 +121,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-840
 
 [One order-five subsquare constrains both quantum mates](PC-840/README.md). Each mate needs at least 21 distinct rays, increasing to 25 for a classical first square and 26 if a ray then occurs five times.
+
+## PC-9335
+
+[Fourier blocks and the minimal-support AME classification](PC-9335/README.md). Includes a labelled order-five phase classifier, a finite orbit count and exact verification scripts.
