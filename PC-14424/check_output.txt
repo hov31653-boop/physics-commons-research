@@ -1,0 +1,11 @@
+bidegree bound (4,4), interpolation tests: 25
+q, order, ell, a, b, residue: 5 12 3 -2 -1 0
+order 12 exact permanent: -46080
+q, order, ell, a, b, residue: 17 36 3 4 1 0
+q, order, ell, a, b, residue: 53 108 3 -2 7 0
+q, order, ell, a, b, residue: 673 1348 337 -12 -23 18
+q, order, ell, a, b, residue: 1093 2188 547 -2 -33 283
+q, order, ell, a, b, residue: 1153 2308 577 -8 33 373
+single and paired quotient permanents: 0 8
+order 24 translation-fixed signed sum: 64
+order 20 exact permanent: -219414528 residue mod 5: 2

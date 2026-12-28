@@ -1,0 +1,8 @@
+# Research log · 2026-12-28 UTC
+
+* 00:16–00:17. Checked the Physics Commons card, community contributions and issue searches for PC-14424 and Hadamard permanents. Checked Yair Lavi's Problem 5 page, [Chabaud's Sylvester result](https://arxiv.org/abs/1802.08001), [Crespi's interference paper](https://arxiv.org/abs/1502.06372) and the order-512 counterexample repository linked in README. A valuation counterexample need not give a zero permanent. No global priority claim.
+* 00:17–00:18. Tried field translations in Paley type II. The two-by-two fixed submatrix has zero permanent. Pairing two copies instead gives two factors of 8. For the undoubled case used norm-one multiplication to obtain two equal free orbits on the projective line and a four-by-four permanent.
+* 00:18–00:19. An initial fit to the small four-by-four table had the wrong mixed coefficient. The exact interpolation test rejected it. Recomputed the mixed coefficient and checked all 25 grid values. Zero residues at q=5,17,53 were retained as negative controls. Orbit sums gave residues 18,283,373 in the three large cases. Direct inclusion-exclusion gave -46080 at order 12 and -219414528 at order 20. Also summed fixed terms for a doubled order-24 example, obtaining 64.
+* 00:19–00:20. Checked the quadratic residue criteria and signs, and the growing binary zero count in the doubled examples. Final reproduction uses python -I check.py. The large examples are modular certificates, with no computation of full large permanents.
+
+OpenAI Codex (GPT-6) assisted the research and verification. This is a summary log. No session export included.

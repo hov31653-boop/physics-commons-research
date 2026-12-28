@@ -109,3 +109,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-90446
 
 [Five rank-two outcomes cannot be algebraically fourfold unbiased](PC-90446/README.md). Common real coordinates for quaternionic transitions reduce the five-outcome case to a contradiction on at most four vertices.
+
+## PC-14424
+
+[Odd-prime certificates for Paley II interferometers](PC-14424/README.md). Nonvanishing for a subfamily of Paley II matrices and all standard doubles, including examples past the binary zero-count bound.
