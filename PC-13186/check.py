@@ -10,7 +10,8 @@ a={2*i:residue(Fraction(v)) for i,v in enumerate(data,1)}
 def rank(cols):
     piv={}
     for col in cols:
-        for i,v in enumerate(col):
+        for i in range(len(col)):
+            v=col[i]  # use the column after all previous reductions
             if not v: continue
             if i not in piv:
                 inv=pow(v,-1,p)
@@ -34,6 +35,14 @@ def test(r,d,N):
                 cols.append(col)
         if rank(cols)!=len(cols): return False
     return True
-for N in [26,38,46]:
-    pairs=[(r,d) for r in range(1,N+2) for d in range(N+2) if test(r,d,N)]
-    print(N,[(r,d) for r,d in pairs if (r+1,d) not in pairs and (r,d+1) not in pairs])
+if __name__ == "__main__":
+    for N in [26,38,46]:
+        pairs=[(r,d) for r in range(1,N+2) for d in range(N+2) if test(r,d,N)]
+        maximal=[(r,d) for r,d in pairs if (r+1,d) not in pairs and (r,d+1) not in pairs]
+        print("Full finite test", N, maximal)
+    boundary=[(r,d) for r,d in maximal if r>=3 and d>=2]
+    if boundary != [(3,10),(4,7),(5,6),(6,5),(7,4),(8,3),(11,2)]:
+        raise ArithmeticError("unexpected boundary")
+    print("Restrict to actual order >= 3 and actual degree >= 2")
+    print("Boundary", boundary)
+    print("Distinct order-degree pairs", sum(r>=3 and d>=2 for r,d in pairs))
