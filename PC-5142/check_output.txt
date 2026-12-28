@@ -1,0 +1,6 @@
+F_19[i], w = 2 + 4i, c = 1 + 6i
+a = 1 shape (8085, 4730) rank 4730
+a = -1 shape (8085, 4730) rank 4730
+a = i shape (8085, 4730) rank 4730
+a = -i shape (8085, 4730) rank 4730
+Singular control passed. Degree bound 43560

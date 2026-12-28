@@ -133,3 +133,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-90331
 
 [Sharp universal exponent 8065 at replica index eight](PC-90331/README.md). A verified interleaved order attains the target for all complex five-party AME tensors. The best exponent from contiguous three-dimensional slabs at eight is 8047.
+
+## PC-5142
+
+[Strong unextendibility for a family of Zauner triples in dimension ten](PC-5142/README.md). The result covers all Gaussian rational unit phases and leaves at most 43,560 algebraic parameter values to examine in the family.
