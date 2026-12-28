@@ -5,7 +5,7 @@ A=[0,0,0,3,0,15,-21,105,-264,939,-2805,9339,-29541,97305,-315483,1040898,-342007
 families={1:[(1,12),(2,8),(3,5),(4,4),(5,3),(8,2),(12,1)],
           2:[(1,8),(2,3),(3,1),(5,0)],3:[(1,5),(2,1),(3,0)],
           4:[(1,4)],5:[(1,3),(2,0)],8:[(1,2)]}
-def full(d,r,h,s,p):
+def column_rank(d,r,h,s,p):
     jets=[[a*pow(i,s+k,p)%p for i,a in enumerate(A)] for k in range(r)]
     piv={}
     for degree in range(d+1):
@@ -15,18 +15,38 @@ def full(d,r,h,s,p):
                 u=[sum(u[i-j]*jets[k][j] for j in range(3,i+1))%p for i in range(27)]
             for a in range(h+1):
                 v=[0]*a+u[:27-a]
-                for i,c in enumerate(v):
+                for i in range(len(v)):
+                    c=v[i]  # read the current reduced column
                     if not c: continue
                     if i not in piv:
                         inv=pow(c,-1,p)
                         piv[i]=[x*inv%p for x in v]
                         break
                     v=[(x-c*y)%p for x,y in zip(v,piv[i])]
-                else: return False
-    return len(piv)==(h+1)*comb(r+d,d)
-for d,pairs in families.items():
-    for r,h in pairs:
-        bad=[s for s in range(112) if not full(d,r,h,s,113)]
-        left=[s for s in bad if not full(d,r,h,s,29)]
-        print(d,r,h,len(bad),left)
+    return len(piv)
+
+if __name__ == "__main__":
+    count=0
+    fallback=[]
+    print("d r h columns shifts_needing_29")
+    for d,pairs in families.items():
+        for r,h in pairs:
+            size=(h+1)*comb(r+d,d)
+            bad=[]
+            for s in range(112):
+                count+=1
+                rank=column_rank(d,r,h,s,113)
+                if rank<size:
+                    bad.append(s)
+                    second=column_rank(d,r,h,s,29)
+                    fallback.append((d,r,h,s,rank,second))
+                    if second!=size:
+                        raise ArithmeticError(fallback[-1])
+            print(d,r,h,size,bad)
+    print("d r h shift rank_113 rank_29")
+    for case in fallback:
+        print(*case)
+    if count!=2016 or [c[:4] for c in fallback]!=[(1,2,8,7),(1,2,8,11),(1,12,1,88)]:
+        raise ArithmeticError("unexpected coverage or fallback set")
+    print(count, "cases verified,",len(fallback),"fallbacks, 0 unresolved")
 

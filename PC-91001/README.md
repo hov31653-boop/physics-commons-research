@@ -29,4 +29,12 @@ For each family and each residue from 0 through 111, elimination gives full colu
 
 ## Reproduction
 
-Run `python -I check.py` with Python 3.9+. [Output](check_output.txt) gives d, r, h, number of residues requiring fallback after the 113 test, and residues still unresolved after the 29 test. Every final list is empty. [Log](log.md).
+Run `python -I check.py` with Python 3.9+. The [output](check_output.txt) lists each family, its column count and all residues requiring the second prime. Of 2,016 cases, 2,013 pass modulo 113. The other three pass modulo 29.
+
+| (d,r,h) | s mod 112 | columns | rank mod 113 | rank mod 29 |
+|---|---|---:|---:|---:|
+| (1,2,8) | 7 | 27 | 26 | 27 |
+| (1,2,8) | 11 | 27 | 26 | 27 |
+| (1,12,1) | 88 | 26 | 25 | 26 |
+
+Run `python -I audit.py` to compare every rank over both fields using sparse products, a different monomial order and row elimination by cross multiplication. It shares the input coefficients and family list. See the [revision log](log.md).
