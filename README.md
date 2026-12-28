@@ -129,3 +129,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-90408
 
 [At least 1,500 isolated labelled seven-qutrit AME classes](PC-90408/README.md). An explicit witness adds 420 signatures. With the cited reduction, the full tangent test covers the entire sector with at least five independent Pauli symmetries.
+
+## PC-90331
+
+[Sharp universal exponent 8065 at replica index eight](PC-90331/README.md). A verified interleaved order attains the target for all complex five-party AME tensors. The best exponent from contiguous three-dimensional slabs at eight is 8047.

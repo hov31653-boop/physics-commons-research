@@ -1,0 +1,13 @@
+Interleaved
+histogram [14, 99, 3983, 3990, 85, 21] deficits 127 127 twice exponent 16130
+Contiguous slabs
+histogram [16, 113, 3967, 3967, 113, 16] deficits 145 145 twice exponent 16094
+slab 0 deficits 96 1
+slab 1 deficits 8 8
+slab 2 deficits 8 8
+slab 3 deficits 8 8
+slab 4 deficits 8 8
+slab 5 deficits 8 8
+slab 6 deficits 8 8
+slab 7 deficits 1 96
+Duplicate rejected. Both certificates verified.
