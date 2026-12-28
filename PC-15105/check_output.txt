@@ -1,0 +1,9 @@
+p, monomials checked: 2 3
+p, monomials checked: 3 10
+p, monomials checked: 5 126
+p, monomials checked: 7 1716
+p, monomials checked: 11 352716
+pairing and reversal checks: 2 11 mod 23
+pairing and reversal checks: 3 7 mod 43
+pairing and reversal checks: 5 7 mod 71
+pairing and reversal checks: 7 11 mod 463

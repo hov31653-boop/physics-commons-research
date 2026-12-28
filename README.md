@@ -113,3 +113,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-14424
 
 [Odd-prime certificates for Paley II interferometers](PC-14424/README.md). Nonvanishing for a subfamily of Paley II matrices and all standard doubles, including examples past the binary zero-count bound.
+
+## PC-15105
+
+[A one-basis obstruction at every prime over p](PC-15105/README.md). A cyclic convolution forces positive valuation spread and a height bound for algebraic phases of an additional unbiased vector.

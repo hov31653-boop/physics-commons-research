@@ -1,0 +1,7 @@
+# Research log · 2026-12-28 UTC
+
+* 00:21–00:22. Checked the card, the Damski–Życzkowski paper, Qian's PC-15105 #9488 and the related PC-6341 #4057. In particular the product case in dimension 15 already has a separate negative result in #4057. Aim for a single-basis condition beyond the stable-place restriction.
+* Initially explored a full-minor argument in residue characteristic two. Python enumeration found a singular submatrix of the order-11 Fourier matrix over the field defined by 1+x+...+x^10 with row indices 0,1,2,3,7 and columns 0,1,2,4,7. Rectangular rank checks for q=11 and q=13 suggested no easy uniform argument based on full minors. No such rank assumption is used.
+* 00:22–00:24. Considered the cyclic convolution of each transformed column with its conjugate in reversed order. At a place over p the column sum times each conjugate coefficient must vanish after reduction for integral inputs. Pairing back against the whole conjugate row contradicts the isometry. Scaling the two matrices independently and using Frobenius modulo p gives the spread estimate even with denominators.
+* 00:24–00:25. Checked transitions in both directions including the qubit phase. Paired places under conjugation to derive the height corollary. Ran python -I check.py. The monomial counts were 3, 10, 126, 1716 and 352716. Four finite-field tests checked the sign convention and bilinear identities. No official checker, no numerical assumptions in the proof.
+* Sources and exact scope are in README.md. AI assistance by OpenAI Codex (GPT-6). No session export included.
