@@ -1,0 +1,13 @@
+multiplicities passing all three half splits: [0, 1, 2, 3, 4, 5]
+minority configurations with a complementary pair: 4
+fivefold rays, cardinality lower bound: 0 25
+fivefold rays, cardinality lower bound: 1 26
+fivefold rays, cardinality lower bound: 2 26
+fivefold rays, cardinality lower bound: 3 26
+fivefold rays, cardinality lower bound: 4 26
+fivefold rays, cardinality lower bound: 5 26
+fivefold rays, cardinality lower bound: 6 26
+fivefold rays, cardinality lower bound: 7 27
+fivefold rays, cardinality lower bound: 8 26
+fivefold rays, cardinality lower bound: 9 27
+fivefold rays, cardinality lower bound: 10 27

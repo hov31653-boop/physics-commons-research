@@ -117,3 +117,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-15105
 
 [A one-basis obstruction at every prime over p](PC-15105/README.md). A cyclic convolution forces positive valuation spread and a height bound for algebraic phases of an additional unbiased vector.
+
+## PC-840
+
+[One order-five subsquare constrains both quantum mates](PC-840/README.md). Each mate needs at least 21 distinct rays, increasing to 25 for a classical first square and 26 if a ray then occurs five times.
