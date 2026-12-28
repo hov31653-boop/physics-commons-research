@@ -1,0 +1,22 @@
+rank modulus: 1009
+explicit ray: squared norm before normalization = 27, all 19320 small nonidentity labels vanish
+indexed signatures: 420, histogram: [((2, 2, 2, 2), 2), ((2, 6, 6, 6), 6), ((6, 6, 8, 8), 24), ((8, 8, 8, 8), 3)]
+explicit nullity histogram: (192, 45, 6, 0)
+('0110011', '0000012', '1000200', 21) forbidden: 13 records: 2 nullity histograms: [((192, 45, 6, 0), 2)]
+('0110011', '0000102', '1001022', 7) forbidden: 7 records: 40 nullity histograms: [((198, 36, 6, 3), 40)]
+('0110011', '0000102', '1212000', 7) forbidden: 13 records: 2 nullity histograms: [((192, 45, 6, 0), 2)]
+('0022220', '0000012', '0102000', 21) forbidden: 13 records: 2 nullity histograms: [((192, 45, 6, 0), 2)]
+('0022220', '0001002', '0100221', 7) forbidden: 7 records: 40 nullity histograms: [((198, 36, 6, 3), 40)]
+('0022220', '0001002', '1020120', 7) forbidden: 13 records: 2 nullity histograms: [((192, 45, 6, 0), 2)]
+all 88 sector records have tangent dimension 57
+rank modulus: 103
+explicit ray: squared norm before normalization = 27, all 19320 small nonidentity labels vanish
+indexed signatures: 420, histogram: [((2, 2, 2, 2), 2), ((2, 6, 6, 6), 6), ((6, 6, 8, 8), 24), ((8, 8, 8, 8), 3)]
+explicit nullity histogram: (192, 45, 6, 0)
+('0110011', '0000012', '1000200', 21) forbidden: 13 records: 2 nullity histograms: [((192, 45, 6, 0), 2)]
+('0110011', '0000102', '1001022', 7) forbidden: 7 records: 40 nullity histograms: [((198, 36, 6, 3), 40)]
+('0110011', '0000102', '1212000', 7) forbidden: 13 records: 2 nullity histograms: [((192, 45, 6, 0), 2)]
+('0022220', '0000012', '0102000', 21) forbidden: 13 records: 2 nullity histograms: [((192, 45, 6, 0), 2)]
+('0022220', '0001002', '0100221', 7) forbidden: 7 records: 40 nullity histograms: [((198, 36, 6, 3), 40)]
+('0022220', '0001002', '1020120', 7) forbidden: 13 records: 2 nullity histograms: [((192, 45, 6, 0), 2)]
+all 88 sector records have tangent dimension 57

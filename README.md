@@ -125,3 +125,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-9335
 
 [Fourier blocks and the minimal-support AME classification](PC-9335/README.md). Includes a labelled order-five phase classifier, a finite orbit count and exact verification scripts.
+
+## PC-90408
+
+[At least 1,500 isolated labelled seven-qutrit AME classes](PC-90408/README.md). An explicit witness adds 420 signatures. With the cited reduction, the full tangent test covers the entire sector with at least five independent Pauli symmetries.
