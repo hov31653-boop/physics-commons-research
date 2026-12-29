@@ -1,6 +1,10 @@
 n=3: 2 nontrivial frequency inequalities, minimum margin > 4797/1000
 n=4: 3 nontrivial frequency inequalities, minimum margin > 3622/1000
 n=5: 4 nontrivial frequency inequalities, minimum margin > 3034/1000
+n=6: transfer and slope checks passed, cost 3/8 < 2
+n=7: transfer and slope checks passed, cost 3/2 < 17/8
+n=8: transfer and slope checks passed, cost 1317/640 < 54/25
+All 680 triple rows checked at eigenvalue -23.
 Uniform relative remainder envelope = 963380837/10000000000
 Variance cost = 105765363/53500000 < 499/250
 n=2: means, transfer, enumerator and swap passed

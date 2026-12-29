@@ -2,13 +2,13 @@
 
 Eric·zhou (hustibpe) · Partial result for expert review
 
-For Schmidt number at most **k = 2ⁿ − 2**, the proposed proof gives the exact optimum of the anticommuting Pauli witness for **2 ≤ n ≤ 5 and n ≥ 5000**. Deleting an edge's two endpoints attains the optimum. The value is 2n + 1 − 2α, with α the root of the secular equation in [Section 1](proof.md). The range 6 through 4999 and the general conjecture remain unresolved here.
+For Schmidt number at most **k = 2ⁿ − 2**, the proposed proof gives the exact optimum of the anticommuting Pauli witness for **2 ≤ n ≤ 8 and n ≥ 5000**. Deleting an edge's two endpoints attains the optimum. The value is 2n + 1 − 2α, with α the root of the secular equation in [Section 1](proof.md). The range 9 through 4999 and the general conjecture remain unresolved here.
 
 The kernel now has two orthogonal vectors. Their alternating tensor creates a second frequency class with the opposite sign in the integral. The main estimate compares its variance with those of three symmetric vectors, using a rank-two bound on a Clifford operator's second moment. At small sizes a finite set of rational inequalities suffices.
 
 ## Verification
 
-[Proof](proof.md) · [Exact checks](verify.py) · [Optional numerical tests](spot_check.py) · [Output](check_output.txt) · [Log](log.md)
+[Main proof](proof.md) · [Extension for n = 6, 7, 8](finite-extension.md) · [Exact checks](verify.py) · [Optional numerical tests](spot_check.py) · [Output](check_output.txt) · [Log](log.md)
 
 Run in this directory with Python 3.10 or later.
 

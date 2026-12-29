@@ -9,3 +9,7 @@ AI-assisted work using OpenAI Codex (GPT-6). This is a research summary. No sess
 - Ran `python -I -X utf8 verify.py` and `python -I -X utf8 spot_check.py` in this directory with Python 3.12.14. All nine nontrivial small-size inequalities passed. The relative error envelope was 0.0963380837 and the variance coefficient was below 1.977, against 1.996 available. The NumPy tests independently constructed the Pauli matrices and checked means, transfer, the enumerator and swap in dimensions 4, 8 and 16. See [check_output.txt](check_output.txt).
 
 The proof has no computational dependence on a 5000-qubit simulation. Its estimates are uniform above the stated cutoff. The intermediate range requires more work.
+
+## Finite extension
+
+After submitting the initial result, I used the two possible output frequencies of each Pauli translate separately. This made the obstruction at n = 6 a degree-one spectral overlap problem. Extending to n = 8 required an operator norm bound for complex combinations of Clifford triples. A real Gram matrix averaged over index permutations supplied the bound. The extended `python verify.py` checked the signed slopes, costs and all 680 rows of the intersection graph. At n = 8 the cost was 1317/640 against 54/25 available. The new remaining interval is 9 through 4999.

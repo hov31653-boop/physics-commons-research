@@ -1,6 +1,7 @@
 """Exact arithmetic checks for PC-6940 at k=2^n-2. Python 3.10+."""
 from fractions import Fraction as Q
 from math import comb, factorial
+from itertools import combinations
 
 
 def secular(n, x):
@@ -28,7 +29,7 @@ def finite(n):
     f = {l: polynomial(m, l) for l in range(-m, m+1) if l % 4 == 1}
     assert [3*a+b for a, b in zip(f[1], f[-3])] == [
         4*comb(n-1, j) for j in range(n+1)]
-    margins = []
+    margins, bounds = [], {}
     for l, row in f.items():
         b = 1 if l % 8 == 1 else -3
         sign = 1 if b == 1 else -1
@@ -40,6 +41,10 @@ def finite(n):
             c = row[j]-f[b][j]
             upper += c/(2*j-(hi if c > 0 else lo))
         margins.append(sign*(l-b) - upper*Q(m*m, 2*d))
+        bounds[l] = upper*Q(m*m, 2*d)
+    if n > 5:
+        extension(n, bounds)
+        return
     assert min(margins) > 0
     print(f"n={n}: {len(margins)} nontrivial frequency inequalities, "
           f"minimum margin > {int(min(margins)*1000)-1}/1000")
@@ -47,6 +52,45 @@ def finite(n):
 
 def exp_lower(x, terms):
     return sum(Q(x)**i/factorial(i) for i in range(terms+1))
+
+
+def extension(n, bounds):
+    p, q, ws, wa, rs, ra = {
+        6: (1, 1, 0, 4, 0, 4),
+        7: (1, Q(9, 8), 8, 4, 2, 28),
+        8: (Q(9, 10), Q(63, 50), 10, 5, 4, 52),
+    }[n]
+    loss = {l: p*(l-1)-a for l,a in bounds.items() if l % 8 == 1}
+    assert min(loss.values()) >= 0
+    weights = {13: (ws, wa)}
+    if n == 8:
+        weights[-11] = (Q(1, 5), Q(1, 5))
+    for l, a in bounds.items():
+        if l % 8 == 1:
+            continue
+        h = (a+q*(l+3))/3
+        if h <= 0:
+            continue
+        s, t = weights[l]
+        assert t >= h
+        if -2-l in loss:
+            b = loss[-2-l]
+            assert b > h and s*(b-h) >= h*b
+        else:
+            assert n == 6 and l == 13
+    cost = Q(3, 2)*(Q(ws*rs+wa*ra, 2**n) + (Q(1, 5) if n == 8 else 0))
+    assert cost < p+q
+    print(f"n={n}: transfer and slope checks passed, cost {cost} < {p+q}")
+
+
+def triples():
+    sets = [set(t) for t in combinations(range(1, 18), 3)]
+    v = [(int(1 in a)-int(2 in a))*(int(3 in a)-int(4 in a)) for a in sets]
+    assert any(v) and 1+Q(273, 23) < 13
+    for a, x in zip(sets, v):
+        row = [y for b, y in zip(sets, v) if len(a & b) == 1]
+        assert len(row) == 273 and sum(row) == -23*x
+    print("All 680 triple rows checked at eigenvalue -23.")
 
 
 def uniform():
@@ -83,6 +127,7 @@ def uniform():
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Assertions must be enabled.")
-    for n in (3, 4, 5):
+    for n in range(3, 9):
         finite(n)
+    triples()
     uniform()
