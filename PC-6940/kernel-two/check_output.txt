@@ -10,3 +10,9 @@ Variance cost = 105765363/53500000 < 499/250
 n=2: means, transfer, enumerator and swap passed
 n=3: means, transfer, enumerator and swap passed
 n=4: means, transfer, enumerator and swap passed
+n=9: cost / budget < 7085/10000
+n=10: cost / budget < 8468/10000
+n=11: cost / budget < 9206/10000
+Independent polynomial integration at 18 test points passed.
+All 4680 sizes n=320..4999 passed.
+Positive transfer costs checked: 710059

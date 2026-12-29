@@ -13,3 +13,9 @@ The proof has no computational dependence on a 5000-qubit simulation. Its estima
 ## Finite extension
 
 After submitting the initial result, I used the two possible output frequencies of each Pauli translate separately. This made the obstruction at n = 6 a degree-one spectral overlap problem. Extending to n = 8 required an operator norm bound for complex combinations of Clifford triples. A real Gram matrix averaged over index permutations supplied the bound. The extended `python verify.py` checked the signed slopes, costs and all 680 rows of the intersection graph. At n = 8 the cost was 1317/640 against 54/25 available. The new remaining interval is 9 through 4999.
+
+## Second extension
+
+Using SciPy linear programming on three spectral distributions produced candidate multipliers for 9, 10 and 11. A trial constraint on a mixed first moment was relaxed from 3 to the justified 4 before selecting the multipliers. At 12 the relaxation did not give a certificate. I rounded the multipliers to millionths and charged all positive residuals to the mass bounds. Running `python small_dual.py` gave certified cost ratios below 0.7085, 0.8468 and 0.9206.
+
+For larger registers a global quadratic approximation left large errors at extreme frequencies. I split off the tails of the reweighted distributions, used a polynomial through degree eight on the remaining transfer costs and sharpened the Gaussian localization estimate. A backward difference recurrence replaced explicit high-degree polynomial integration. Running `python bridge.py` checked 710059 positive costs in 4680 sizes and independently compared 18 values with direct coefficient integration at zero exponent parameter. The open interval in this approach is now 12 through 319. No session data is included.
