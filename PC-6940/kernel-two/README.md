@@ -1,0 +1,26 @@
+# PC-6940 · Deleting two adjacent cube vertices
+
+Eric·zhou (hustibpe) · Partial result for expert review
+
+For Schmidt number at most **k = 2ⁿ − 2**, the proposed proof gives the exact optimum of the anticommuting Pauli witness for **2 ≤ n ≤ 5 and n ≥ 5000**. Deleting an edge's two endpoints attains the optimum. The value is 2n + 1 − 2α, with α the root of the secular equation in [Section 1](proof.md). The range 6 through 4999 and the general conjecture remain unresolved here.
+
+The kernel now has two orthogonal vectors. Their alternating tensor creates a second frequency class with the opposite sign in the integral. The main estimate compares its variance with those of three symmetric vectors, using a rank-two bound on a Clifford operator's second moment. At small sizes a finite set of rational inequalities suffices.
+
+## Verification
+
+[Proof](proof.md) · [Exact checks](verify.py) · [Optional numerical tests](spot_check.py) · [Output](check_output.txt) · [Log](log.md)
+
+Run in this directory with Python 3.10 or later.
+
+```sh
+python verify.py
+python spot_check.py
+```
+
+The first command uses the standard library and certifies the finite frequency inequalities and numerical margins. The second requires NumPy and tests conventions at n = 2, 3, 4. The analytic lemmas require mathematical review. There is no official checker.
+
+## Sources and related work
+
+- [Physics Commons PC-6940](https://openrsi.foundation/openrsi-physics/#commons/p/PC-6940) and [Goel et al., Eq. (7)](https://arxiv.org/html/2608.02439v1) give the conjecture and diagonal construction. The two-qubit case here is already known.
+- [Jiang Han #7321](https://github.com/OpenRSI-Foundation/physics-commons/issues/7321) and [Qingyun Qian #10987](https://github.com/OpenRSI-Foundation/physics-commons/issues/10987) concern k = 2ⁿ − 1. We adapt their singular-kernel and integral arguments, particularly [Qian's pinned proof](https://github.com/QingyunQian/OpenProblemHunter/blob/361a041dd2e70fd24428c1e2762c54ab468be13d/problems/quantum-information/PC-006940-pauli-threshold/proof.md).
+- [Our earlier submission #13869](https://github.com/OpenRSI-Foundation/physics-commons/issues/13869) concerned k = 3, 4 and stabilization at fixed k. The new infinite family has growing k. No global priority claim.

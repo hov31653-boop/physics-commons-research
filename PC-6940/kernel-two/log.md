@@ -1,0 +1,11 @@
+# Research log · PC-6940 · 2026-12-29 UTC
+
+AI-assisted work using OpenAI Codex (GPT-6). This is a research summary. No session transcript is attached.
+
+- Rechecked the source, prior submissions and the earlier projection work. The single-kernel proof in #10987 suggested an averaged trace obstruction for a two-dimensional kernel.
+- Around 15:01–15:03, reran the exploratory SciPy relaxation with `python work/lpp694.py`. First moments alone allowed a positive excess of about 0.131767 at n = 6, with relaxed support −11, 1, 13. This was a relaxation, with no physical counterexample. The two swap sectors needed a joint constraint.
+- Around 15:03–15:07, compared the alternating vector with the three Pauli translates. The displaced vectors have low Schmidt rank. Bounding their squared norm by the defect gave a relative error. To handle their second moment, compressed the bivectors and localized three approximately commuting observables with Gaussian measurements. Bounding a hyperbolic cosine on products and reweighting the spectral distribution controlled the third moment.
+- Around 15:08–15:12, kept separate signed slopes for the two sectors. Direct integration of the polynomial coefficients sufficed for n = 3, 4, 5. Conservative Taylor and localization bounds gave a sufficient cutoff n = 5000. Drafted the proof and replaced floating point margins with exact rational tests. The exploratory LP is omitted because the proof does not use its output.
+- Ran `python -I -X utf8 verify.py` and `python -I -X utf8 spot_check.py` in this directory with Python 3.12.14. All nine nontrivial small-size inequalities passed. The relative error envelope was 0.0963380837 and the variance coefficient was below 1.977, against 1.996 available. The NumPy tests independently constructed the Pauli matrices and checked means, transfer, the enumerator and swap in dimensions 4, 8 and 16. See [check_output.txt](check_output.txt).
+
+The proof has no computational dependence on a 5000-qubit simulation. Its estimates are uniform above the stated cutoff. The intermediate range requires more work.

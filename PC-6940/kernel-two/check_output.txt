@@ -1,0 +1,8 @@
+n=3: 2 nontrivial frequency inequalities, minimum margin > 4797/1000
+n=4: 3 nontrivial frequency inequalities, minimum margin > 3622/1000
+n=5: 4 nontrivial frequency inequalities, minimum margin > 3034/1000
+Uniform relative remainder envelope = 963380837/10000000000
+Variance cost = 105765363/53500000 < 499/250
+n=2: means, transfer, enumerator and swap passed
+n=3: means, transfer, enumerator and swap passed
+n=4: means, transfer, enumerator and swap passed
