@@ -1,0 +1,27 @@
+# PC-6940 · Exact Pauli witness bounds for Schmidt numbers three and four
+
+Eric·zhou (hustibpe) · Partial result for expert review
+
+For every register size n ≥ 2, the proposed proof gives **M(n,3) = 1 + 2√2** and **M(n,4) = 5** for the anticommuting Pauli witness. It also gives M(n,k) ≤ k+1 and proves stabilization at n ≥ ⌊k²/2⌋ for each fixed k ≥ 2. The general conjecture remains open.
+
+[Proof](proof.md) · [Exact checks](verify.py) · [Expected output](check_output.txt) · [Research log](log.md)
+
+A Gaussian fourth moment handles four. For three, rotation of the generators and decomposition into Clifford representations reduce the upper bound to four qubits. An exact exterior-power identity controls the unweighted three-dimensional projection. A pairwise transition bound then handles unequal Schmidt coefficients.
+
+## Reproduce
+
+Run in this directory with Python 3.10 or later, standard library only.
+
+```sh
+python verify.py
+```
+
+The script compares two constructions on every alternating triple in dimensions 4, 8 and 16, checks a matrix polynomial over the integers, verifies rational inequalities and tests the two attaining vectors. The reduction, geometric estimate and analytic inequalities require mathematical review. No official checker is listed.
+
+## Scope and sources
+
+- [Physics Commons PC-6940](https://openrsi.foundation/openrsi-physics/#commons/p/PC-6940) defines the unrestricted optimization over states of bounded Schmidt number.
+- [Goel et al., Detecting high-dimensional entanglement with simple measurements](https://arxiv.org/html/2608.02439v1), Eqs. (5)–(7) and Appendix D, supply the conjecture, graph construction and previous bounds. Their half-dimension case includes k = 4 at n = 3. At n = 2, k = 4 is unrestricted.
+- [Jiang Han, #7321](https://github.com/OpenRSI-Foundation/physics-commons/issues/7321) addressed k = 2ⁿ−1 for n = 2 through 6. [Qingyun Qian, #10987](https://github.com/OpenRSI-Foundation/physics-commons/issues/10987) addressed that cutoff for all n. This overlaps k = 3 at n = 2. Neither cutoff proof is needed here.
+
+The proposed advances concern the upper bounds for k = 3 from n = 3 onward and k = 4 from n = 4 onward, together with fixed-k reduction. No global priority claim.

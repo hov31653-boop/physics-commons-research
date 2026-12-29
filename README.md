@@ -145,3 +145,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 ## PC-90298
 
 [Sharp dimension bound with three scalar Pauli checks](PC-90298/README.md). A proposed exclusion of the remaining three-check pattern gives a maximum of 12 for this subclass. The unrestricted nine-qubit distance-three problem remains open.
+
+## PC-6940
+
+[Sharp Pauli witness bounds for Schmidt numbers three and four](PC-6940/README.md). The proposed maxima are 1 + 2√2 and 5 for every n ≥ 2. A fixed-k reduction bounds the number of qubits needed to test each remaining case.

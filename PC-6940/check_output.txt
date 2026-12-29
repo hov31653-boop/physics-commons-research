@@ -1,0 +1,8 @@
+n=2, 4 columns, both constructions agree, G^2-4G-45I=0
+n=3, 56 columns, both constructions agree, G^2-4G-45I=0
+n=4, 560 columns, both constructions agree, G^2-4G-45I=0
+c = 10/13 a = 3472490421729/105625000000
+4ad-b^2 = 10501896071972007689/16503906250000000000
+c = 2/3 a = 181138543169/5625000000
+p'(21/25) = 201029177183/23437500000 p(21/25) = 94278445453/195312500000
+Path and square witnesses verified.
