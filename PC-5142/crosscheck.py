@@ -54,8 +54,38 @@ def matrix(p,a,i,w):
     A %= p
     return A
 
+def verify_supports():
+    """Recover generator exponents by interpolation on all 40 nonzero residues."""
+    p = 41
+    kinds = "C" + "NC"*4 + "U"*5 + "V"*5
+    # Group by equation and bilinear monomial, combining repeated terms.
+    samples = {}
+    for a in range(1,p):
+        for j,(_,_,row) in enumerate(generators(p,a,9,10)):
+            for u,v,h in row:
+                values = samples.setdefault((j,u,v), [0]*(p-1))
+                values[a-1] = (values[a-1] + h) % p
+        require(j+1 == len(kinds))
+    # Coefficients live in [-8,8] before scaling and [-16,8] even
+    # under the coarse bound after scaling, so there is no wraparound.
+    for shift,expected in [(0, [(0,0),(-8,8),(0,0),(-8,8)]),
+                           (-4,[(-4,-4),(-8,0),(-4,-4),(-8,0)])]:
+        seen = {k:set() for k in "NCUV"}
+        for (j,u,v),values in samples.items():
+            offset = shift*((u>=5)+(v>=5))
+            scaled = [x*pow(a,offset,p)%p for a,x in enumerate(values,1)]
+            for e in range(-20,20):
+                # This character sum is 40 times the coefficient mod 41.
+                if sum(x*pow(a,-e,p) for a,x in enumerate(scaled,1)) % p:
+                    seen[kinds[j]].add(e)
+        ranges = [(min(seen[k]),max(seen[k])) for k in "NCUV"]
+        print("mod 41 interpolation, shift",shift,"ranges N C U V",ranges,flush=True)
+        require(ranges == expected)
+
+
 if __name__ == "__main__":
     require(9**2 % 41 == 40 and 10**5 % 41 == 1)
+    verify_supports()
     for a in (1,-1,9,-9):
         A = matrix(41,a,9,10)
         r = rank(A,41)

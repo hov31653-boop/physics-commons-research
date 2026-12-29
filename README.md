@@ -136,7 +136,7 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 
 ## PC-5142
 
-[Strong unextendibility for a family of Zauner triples in dimension ten](PC-5142/README.md). The result covers all Gaussian rational unit phases and leaves at most 43,560 algebraic parameter values to examine in the family.
+[Strong unextendibility for a family of Zauner triples in dimension ten](PC-5142/README.md). The result covers all Gaussian rational unit phases and leaves at most 32,560 algebraic parameter values to examine in the family.
 
 ## PC-90177
 

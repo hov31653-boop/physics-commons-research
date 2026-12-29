@@ -3,4 +3,16 @@ a = 1 shape (8085, 4730) rank 4730
 a = -1 shape (8085, 4730) rank 4730
 a = i shape (8085, 4730) rank 4730
 a = -i shape (8085, 4730) rank 4730
-Singular control passed. Degree bound 43560
+Singular control passed.
+Before scaling
+N rows 1320 generator range (0, 0) width <= 0
+C rows 1375 generator range (-8, 8) width <= 16
+U rows 2695 generator range (0, 0) width <= 0
+V rows 2695 generator range (-8, 8) width <= 16
+Unscaled degree bound 65120
+After scaling both second components by a^-4
+N rows 1320 generator range (-4, -4) width <= 0
+C rows 1375 generator range (-8, 0) width <= 8
+U rows 2695 generator range (-4, -4) width <= 0
+V rows 2695 generator range (-8, 0) width <= 8
+Degree bound 32560

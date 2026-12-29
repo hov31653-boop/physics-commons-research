@@ -139,6 +139,47 @@ def rank(A, modulus, block=96):
     return r
 
 
+def degree_bound(shift):
+    """Bound each original row after scaling both second components by a^shift.
+
+    Enumerate possible exponents before cancellation. Monomial multipliers
+    contribute the same power to the two terms of the skew projection.
+    """
+    pos = set(range(5))                 # P and Q
+    neg = {-k for k in pos}           # R and S
+    def product_support(x, y):
+        return {a+b for a in x for b in y}
+
+    one = {shift}
+    second = product_support(pos, one)
+    supports = {
+        "N": one,
+        "C": product_support(neg, neg) | product_support(second, second),
+        "U": one,
+        "V": product_support(neg | second, neg | second),
+    }
+    pairs = list(multisets(range(10), 2))
+    counts = dict.fromkeys(supports, 0)
+    total = 0
+    for name, exps in supports.items():
+        ds = [0]*4 if name == "N" else [0]*5 if name == "C" else range(5)
+        for d in ds:
+            for m in pairs:
+                for n in pairs:
+                    if (sum(m)-sum(n)+d) % 5:
+                        continue
+                    if d == 0 and (m > n or (m == n and name != "N")):
+                        continue
+                    offset = shift * sum(j >= 5 for j in m+n)
+                    low, high = min(exps)+offset, max(exps)+offset
+                    counts[name] += 1
+                    total += high-low
+        print(name, "rows", counts[name], "generator range",
+              (min(exps), max(exps)), "width <=", max(exps)-min(exps))
+    require(counts == {"N":1320, "C":1375, "U":2695, "V":2695})
+    return total
+
+
 if __name__ == "__main__":
     require(red(c*c.conjugate()) == p-1 and red(w*w*w*w*w) == 1 and w != 1)
     print("F_19[i], w = 2 + 4i, c = 1 + 6i")
@@ -151,5 +192,13 @@ if __name__ == "__main__":
     # Check pivot skipping, row swaps and block updates.
     control = np.array([[0,1,1,0],[0,0,1,2],[0,1,2,2]],dtype=np.float64)
     require(rank(control,p,2) == 2)
-    print("Singular control passed. Degree bound", 16*5*275+8*(275+4*605))
+    print("Singular control passed.")
+    print("Before scaling")
+    unscaled = degree_bound(0)
+    require(unscaled == 65120)
+    print("Unscaled degree bound", unscaled)
+    print("After scaling both second components by a^-4")
+    scaled = degree_bound(-4)
+    require(scaled == 32560)
+    print("Degree bound", scaled)
 

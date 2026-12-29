@@ -6,7 +6,7 @@ Eric·zhou · hustibpe · [Physics Commons](https://openrsi.foundation/openrsi-p
 
 Take the two-circulant family $G_{10}^{(1)}(a)$ of [Lampio, Szöllősi and Östergård, §5, p. 9][L] and the associated Zauner triples specified below, with $|a|=1$. I prove the following **partial result**.
 
-* Outside a set of at most **43,560 algebraic parameter values**, no unit vector is unbiased to all three bases. In particular this excludes every transcendental parameter.
+* Outside a set of at most **32,560 algebraic parameter values**, no unit vector is unbiased to all three bases. In particular this excludes every transcendental parameter.
 * The exclusion also holds for **every Gaussian rational unit phase** $a\in\mathbb Q(i)$, and for every root of unity of order dividing $20\cdot19^e$ for some $e\ge0$. More generally it suffices that $a$ reduce to a twentieth root of unity at some place above 19.
 
 The bound counts parameter values, with no quotient by equivalence. It bounds a candidate exceptional set. I do not assert there are actual exceptions. This does not determine $N(10)$ or settle unrestricted quartets.
@@ -98,15 +98,36 @@ If $a$ is algebraic and reduces to a twentieth root at a place over 19, extend t
 
 ## 5. A uniform finite exceptional set
 
-In the original matrix, the $C_k$ rows have Laurent exponents between $-8$ and $8$ and the $V$ rows between $-4$ and $4$. All remaining rows are constant. Clear negative powers separately in each row. The modular test at $a=1$ shows at least one full-size minor is a nonzero polynomial over $\mathbb Q(i,\omega)$, since the changes in §4 preserved rank. Its degree is at most
+The original $V$ equations contain $R_k S_l$ and $-Q_k P_l$, reaching exponents $-8$ and $8$, respectively. The $C_k$ equations have the same range. Counting the unscaled widths therefore gives $16(5\cdot275+275+4\cdot605)=65{,}120$. I use the following change of variables suggested in the [review of #11325](https://github.com/OpenRSI-Foundation/physics-commons/issues/11325#issuecomment-8162284094) to improve the count.
+
+In the formal polynomial matrix of §3, substitute
 
 $$
- 16\cdot5\cdot275+8(275+4\cdot605)=43560.
+ X_k=(x_k,a^{-4}y_k),\qquad Z_k=(Z_{k,0},a^{-4}Z_{k,1})
 $$
 
-Any possible extension forces this polynomial to vanish. This proves the generic assertion without extrapolating from a finite sample of complex phases.
+with the symbols on the right now formal variables. This operation is invertible for every $a\ne0$. It commutes with exchange, preserves the mode weights, and multiplies each skew basis element by a single power of $a$, since its two monomials contain the same total number of second components. It therefore acts by an invertible diagonal column scaling. The physical conjugacy relation need not be imposed on the new formal variables.
+
+The two coefficients in each transformed $V$ form are now drawn from $R,S,a^{-4}Q,-a^{-4}P$, all supported in $[-4,0]$. Their products are supported in $[-8,0]$. The two terms of $C_k$ have coefficients $R_kS_k$ and $a^{-8}P_kQ_k$, also supported in $[-8,0]$. Every norm difference and every $U$ equation acquires only the factor $a^{-4}$.
+
+| Equation | Rows | Exponents before the multiplier | Width at most |
+|---|---:|---:|---:|
+| Norm differences | 1,320 | $-4$ | 0 |
+| $C_k$ | 1,375 | $[-8,0]$ | 8 |
+| $U$ | 2,695 | $-4$ | 0 |
+| $V$ | 2,695 | $[-8,0]$ | 8 |
+
+If the multiplier $X^m Z^n$ contains $s$ second components, it shifts the entire row by $-4s$, including the exchanged term. This preserves the width. Multiplying each row by a power of $a$ that moves its lower endpoint to zero gives a polynomial matrix of the same rank at every nonzero parameter. At $a=1$ these scalings are the identity. By §4 some maximal minor is nonzero modulo 19 there, so the corresponding determinant over $\mathbb Q(i,\omega)$ is a nonzero polynomial. Its degree is at most the sum of the degree bounds of its selected rows, and hence at most
+
+$$
+ 8\big(5\cdot275+275+4\cdot605\big)=8(1375+2695)=32{,}560.
+$$
+
+Every common unbiased vector forces rank deficiency by §3, hence a zero of this polynomial. Its roots are algebraic and there are at most 32,560 distinct roots. This bound does not require any candidate root to yield an actual extension.
 
 ## Reproduction and credit
+
+For §5 the main program enumerates all row multipliers and sums upper bounds on Laurent widths before and after scaling. The second program interpolates the bilinear generators over all 40 nonzero elements of $\mathbb F_{41}$ to check their exponent ranges. Even the coarse post-scaling interval $[-16,8]$ has width below 40, so these exponents are distinct modulo 40. The interpolation checks the formulas in one field. The characteristic-zero bound follows from the support argument above.
 
 Run **python check.py** with NumPy. See [check_output.txt](check_output.txt) and [research log](log.md). An optional second test, **python crosscheck.py**, constructs the matrix of §3 directly over $\mathbb F_{41}$ with $i=9,\omega=10$ and no quadratic-field substitution. It uses the same rank routine. See [second output](crosscheck_output.txt). The computation is modular Gaussian elimination. The script uses binary64 arrays for small integers. Reduced entries are between 0 and 18 in the main test (40 in the second test), and dense products have inner dimension at most 96, so each sum of absolute products is at most $96\cdot18^2=31104$ in the main test and $96\cdot40^2=153600$ in the second. This is well within exact integer range. In the floor reductions, a nonintegral quotient is at least $1/41$ from an integer, and exact integer quotients are representable. The code checks every selected pivot-block inverse. Scalar Gaussian arithmetic uses only small integer additions and products.
 

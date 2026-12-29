@@ -1,3 +1,5 @@
+mod 41 interpolation, shift 0 ranges N C U V [(0, 0), (-8, 8), (0, 0), (-8, 8)]
+mod 41 interpolation, shift -4 ranges N C U V [(-4, -4), (-8, 0), (-4, -4), (-8, 0)]
 mod 41, a = 1 shape (8085, 4730) rank 4730
 mod 41, a = -1 shape (8085, 4730) rank 4730
 mod 41, a = 9 shape (8085, 4730) rank 4730
