@@ -6,14 +6,14 @@ Eric·zhou (hustibpe) · PC-6940 · Partial result for expert review
 
 Use the $m=2n+1$ anticommuting Pauli strings $S_j$ of [PC-6940](https://openrsi.foundation/openrsi-physics/#commons/p/PC-6940), acting on dimension $d=2^n$. They are the all-$Z$ string and a single $X$ or $Y$ with $Z$ on the less significant bits and identity on the more significant bits. Write $M(n,k)$ for the maximum expectation of $\sum_j S_j\otimes S_j^T$ at Schmidt number at most $k$. Let $\mu(n,k)$ be the maximum adjacency spectral radius of an induced $k$-vertex subgraph of the binary $n$-cube.
 
-**Theorem.** For $2\le n\le11$ and for every $n\ge320$, put $k=d-2$. Then
+**Theorem.** For $2\le n\le12$ and for every $n\ge180$, put $k=d-2$. Then
 
 $$
 M(n,k)=1+2\mu(n,k)=m-2\alpha,\qquad
 \frac1\alpha=\sum_{j=1}^{n-1}\frac{\binom{n-1}{j}}{2j-\alpha},\qquad 0<\alpha<2.
 $$
 
-Deleting the endpoints of any edge attains the graph optimum. This argument leaves $12\le n<320$ unresolved and does not establish the unrestricted conjecture.
+Deleting the endpoints of any edge attains the graph optimum. This argument leaves $13\le n<180$ unresolved and does not establish the unrestricted conjecture.
 
 We use the matrix and secular-equation ideas of [Han](https://github.com/OpenRSI-Foundation/physics-commons/issues/7321) and the frequency and integral method of [Qian, §§1–3 and the change of variables in §4](https://github.com/QingyunQian/OpenProblemHunter/blob/361a041dd2e70fd24428c1e2762c54ab468be13d/problems/quantum-information/PC-006940-pauli-threshold/proof.md). Their kernel has dimension one. The main additional step here is to couple the two swap sectors for a rank-two kernel. We include all bounds used below.
 
@@ -67,7 +67,7 @@ $$
 
 Indeed the uncentered means are $3A_0+V$ and $A_0-V$, by tracing against $(I\pm F)/2$ on the tensor square of the range.
 
-**Small cases.** For $n=3,4,5$, [verify.py](verify.py) certifies $D_1(l)\le l-1$ and $D_{-3}(l)\le-(l+3)$ on the full respective frequency sets. It bisects the secular root using rational arithmetic and encloses each integrated coefficient with the correct sign. Thus (3) bounds (2) by $-2\delta$. For n = 6, 7, 8 see the [finite extension](finite-extension.md) after Section 4. The [range extension](range-extension.md) proves n = 9, 10, 11 and 320 through 4999. Sections 3 through 6 below give the large-size argument for n ≥ 5000.
+**Small cases.** For $n=3,4,5$, [verify.py](verify.py) certifies $D_1(l)\le l-1$ and $D_{-3}(l)\le-(l+3)$ on the full respective frequency sets. It bisects the secular root using rational arithmetic and encloses each integrated coefficient with the correct sign. Thus (3) bounds (2) by $-2\delta$. For n = 6, 7, 8 see the [finite extension](finite-extension.md) after Section 4. The [range extension](range-extension.md) proves n = 9, 10, 11 and 320 through 4999. The [next supplement](middle.md) covers 12 and 180 through 319. Sections 3 through 6 below give the large-size argument for n ≥ 5000.
 
 ## 3. A low-Schmidt-rank bound on the second moment
 
