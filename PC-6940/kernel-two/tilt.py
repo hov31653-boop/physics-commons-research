@@ -30,10 +30,15 @@ def cosh_lower(y2):
 def test(n, threshold, profile, small):
     m = 2*n+1
     data = base['differences'](m)
-    assert m*m*(1+Q(scale*(2*m*m+16*m**4),2**n)) < err
+    assert m*m*(1+Q(scale*(2*m+16*m**3),2**n)) < err
     k, t, p0, q0 = [Q(a,100) for a in profile[:4]]
     assert (small and 0 < t < 1) or (not small and t == 0)
     p, q = 1+p0/m, 1+q0/m
+    if n < 80:
+        # cosh(2 log r)^(m/2) enclosed above by rational arithmetic.
+        base_r = Q(67,50)
+        b2 = (base_r**2+base_r**(-2))/2
+        norm = b2**n*Q(isqrt((b2*10**24)//1)+1,10**12)
     freq = list(range(1-4*((m+1)//4),m+1,4))
     assert len(freq) == n+1
     R, W = {}, dict.fromkeys(freq,Q(0))
@@ -49,7 +54,11 @@ def test(n, threshold, profile, small):
             value = Q(data[abs(x)//2]-data[abs(b)//2]+err,scale)
             res = value-(p if sym else -q)*(x-b)
             # Symmetric window has an additional five units of radius.
-            if max(0,abs(x)-(5 if sym else 0))**2 > 4*k*m:
+            if n < 80:
+                divisor = 2000 if sym else 100
+                g = (base_r**x+base_r**(-x))/(4*(m+1)*norm)
+                central[x] = res+k*(1-g)*Q((x-b)**2,divisor*m)
+            elif max(0,abs(x)-(5 if sym else 0))**2 > 4*k*m:
                 first = min(first,abs(x))
                 tail = max(tail,res*m/(x-b)**2)
             else:
@@ -83,7 +92,7 @@ def test(n, threshold, profile, small):
             assert rs > h
             W[u] = h*rs/(rs-h)
     # A rational combination of moment bounds, with a uniform residual.
-    coeff = [Q(a,10**9) for a in profile[4]]
+    coeff = [Q(a,10**9 if n >= 80 else 10**10) for a in profile[4]]
     assert len(coeff) == 14 and min(coeff) >= 0
     theta = 1+Q(3*(m-3)*(m-4),2*(2*m-11))
     B2 = 2*m+Q(37,4)*Q(isqrt(n*10**6)+1,1000)+27
@@ -114,11 +123,11 @@ if __name__ == '__main__':
     if not __debug__:
         raise SystemExit('Assertions required.')
     records = [json.loads(line) for line in (here/'tilt.jsonl').read_text().splitlines()]
-    assert [row[0] for row in records] == list(range(80,180))
+    assert [row[0] for row in records] == list(range(73,180))
     values = []
     for n, raw, left, right in records:
         threshold = Q(raw,100)
         assert 0 < threshold < 1
         values.extend((test(n,threshold,r,side),n) for r,side in ((left,True),(right,False)))
     top, n = max(values)
-    print(f"{len(values)} certificates for 80..179 passed. Worst ratio at n={n} below {(top*100000)//1+1}/100000.")
+    print(f"{len(values)} certificates for 73..179 passed. Worst ratio at n={n} below {(top*100000)//1+1}/100000.")

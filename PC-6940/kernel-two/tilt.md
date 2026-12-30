@@ -1,6 +1,6 @@
-# Shifting the transfer errors for 80 through 179
+# Shifting the transfer errors for 73 through 179
 
-We prove the same two-dimensional kernel formula at $80\le n\le179$. This supplement uses the notation of [the main proof](proof.md), the [transfer test](range-extension.md) and the [conditional dephasing estimate](middle.md). The latter estimate does not use the lower endpoint 180 in its proof. All frequency comparisons below are certified in [tilt.py](tilt.py) using [tilt.jsonl](tilt.jsonl).
+We prove the same two-dimensional kernel formula at $73\le n\le179$. This supplement uses the notation of [the main proof](proof.md), the [transfer test](range-extension.md) and the [conditional dephasing estimate](middle.md). The latter estimate does not use the lower endpoint 180 in its proof. All frequency comparisons below are certified in [tilt.py](tilt.py) using [tilt.jsonl](tilt.jsonl).
 
 ## 1. Splitting by the scalar part of the compression
 
@@ -54,7 +54,7 @@ Thus it suffices to control $\sum_i\langle z_i,W(H)z_i\rangle$ by the linear bud
 
 ## 3. Tail and recurrence details
 
-The profiles use $p=1+p_0/m$, $q=1+q_0/m$ and a parameter $k_0$ specifying a central alternating radius $2\sqrt{k_0m}$. The symmetric radius is five larger, accommodating both reflections used above. Outside these windows set the adjusted residuals to zero. To compensate, in each sector independently, let $T$ be the maximum positive part of the raw residual ($-L$ or $Q$ before adjustment) divided by $(x-b)^2/m$ on that tail, taking zero on an empty tail. Add $T\pi/(1-\pi)$ times $(x-b)^2/m$ on the central range, where $\pi$ bounds the tail probability after reweighting by $(x-b)^2$. This is the same mass comparison as [Section 4 of the range extension](range-extension.md). Adjustments precede the transfer, so they apply to $e_i,w$.
+For n = 80 through 179 the profiles use $p=1+p_0/m$, $q=1+q_0/m$ and a parameter $k_0$ specifying a central alternating radius $2\sqrt{k_0m}$. The symmetric radius is five larger, accommodating both reflections used above. Outside these windows set the adjusted residuals to zero. To compensate, in each sector independently, let $T$ be the maximum positive part of the raw residual ($-L$ or $Q$ before adjustment) divided by $(x-b)^2/m$ on that tail, taking zero on an empty tail. Add $T\pi/(1-\pi)$ times $(x-b)^2/m$ on the central range, where $\pi$ bounds the tail probability after reweighting by $(x-b)^2$. This is the same mass comparison as [Section 4 of the range extension](range-extension.md). Adjustments precede the transfer, so they apply to $e_i,w$.
 
 For the reweighted vector the rank is at most $2(m+1)$. Let $u_0$ be the smallest absolute frequency on the tail. From the product-state calculation in Section 5 of the main proof, before using the subgaussian bound, one has
 
@@ -69,7 +69,17 @@ $$
 =\sum_{j\ge1}\frac{m x^{2j}}{4j(2j-1)},\qquad x=u_0/m.
 $$
 
-Use the first 18 nonnegative terms, capped at 20 and rounded down to twelve decimal places, or the original exponent $k_0$ if larger. An empty tail has $T=0$. The checker uses a lower Taylor sum for the exponential. For the integral enclosures it uses the same scaled backward differences as [bridge.py](bridge.py), checking at each $n$ that the accumulated error in units of $10^{-18}$ is at most $m^2(1+10^{18}(2m^2+16m^4)/2^n)<10^{10}$. This includes the nonlinear secular parameter.
+Use the first 18 nonnegative terms, capped at 20 and rounded down to twelve decimal places, or the original exponent $k_0$ if larger. An empty tail has $T=0$. The checker uses a lower Taylor sum for the exponential. For the integral enclosures it uses the same scaled backward differences as [bridge.py](bridge.py), checking at each $n$ that the accumulated error in units of $10^{-18}$ is at most $m^2(1+10^{18}(2m+16m^3)/2^n)<10^{10}$. This includes the nonlinear secular parameter.
+
+The last error bound retains the division by $m+j\ge m$ in the recurrence for the omitted terms. The rounding term remains one unit per step.
+
+**Smooth allowance at 73 through 79.** For these seven sizes we keep every frequency. Put $r=67/50$ and $c=(r^2+r^{-2})/2$. Let $N$ be an upper bound for $c^{m/2}$ obtained by multiplying $c^n$ by an upper enclosure of $\sqrt c$. At frequency $x$ add to the residual in its sector
+
+$$
+\frac{\gamma(x-b)^2}{m}\left(1-\frac{r^x+r^{-x}}{4(m+1)N}\right).
+$$
+
+The expectation of this addition is nonnegative for $\gamma\ge0$ by the same reweighted hyperbolic cosine bound at $t'=\log r$. This allows a negative adjustment at very large frequencies while charging the rest of the sector. For these rows the first profile integer divided by 10000 gives $\gamma$ in the alternating sector. The symmetric sector uses one twentieth of that value. The remaining three parameters are in hundredths and the fourteen coefficients are in ten-billionths.
 
 ## 4. Checking the cost
 
@@ -91,4 +101,4 @@ $$
 
 Both sides are piecewise linear, so the tests at $0,a_*/3,1/3$ suffice.
 
-The JSON lines store $n$, threshold in hundredths, then the small and large profiles. The four profile parameters $k_0,t,p_0,q_0$ are in hundredths, followed by coefficients in billionths. Numerical optimization was used only to find candidates. To certify each one the script bounds the hyperbolic cosine from below by forty terms rounded down and the denominator exponential from above by a Taylor sum with a geometric tail. All 200 comparisons use rational arithmetic. The remaining interval of the two-dimensional kernel problem is $13\le n\le79$.
+The JSON lines store $n$, threshold in hundredths, then the small and large profiles. For n ≥ 80 the four profile parameters $k_0,t,p_0,q_0$ are in hundredths, followed by coefficients in billionths. Numerical optimization was used only to find candidates. To certify each one the script bounds the hyperbolic cosine from below by forty terms rounded down and the denominator exponential from above by a Taylor sum with a geometric tail. All 214 comparisons use rational arithmetic. The remaining interval of the two-dimensional kernel problem is $13\le n\le72$.
