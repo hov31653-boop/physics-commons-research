@@ -135,7 +135,7 @@ $$
 +z(y-z)h_3^2-z(x-y)(h_1-h_3)^2. \tag{5}
 $$
 
-If $y=0$ this suffices. Otherwise rescale to $y=1$ and drop the nonpositive $h_2$ term. Put $A=x^2-z$, $B=z(x-1)$. Completing the square gives $Ah_1^2+B(h_1-h_3)^2\ge ABh_3^2/(A+B)$ with quotient zero if both vanish. Always $A\ge2B$. When $z\le21/25$ we have
+If $y=0$ this suffices. Otherwise rescale to $y=1$ and drop the nonpositive $h_2$ term. Put $A=x^2-z$, $B=z(x-1)$. Completing the square gives $Ah_1^2+B(h_1-h_3)^2\ge ABh_3^2/(A+B)$ with quotient zero if both vanish. Since $0\le z\le1$, the identity $A-2B=(x-z)^2+z(1-z)$ gives $A\ge2B$. When $z\le21/25$ we have
 
 $$
 A=(x-1)^2+2(x-1)+1-z
