@@ -23,3 +23,7 @@ For larger registers a global quadratic approximation left large errors at extre
 ## Third extension
 
 The unconstrained numerical dual at 12 exceeded the budget. I added the traceless transition inequality, bounds on the mean and swap of the errors, and four parameter boxes. The largest certified cost ratio for 12 is below 0.9939. For 180 through 319 I localized with three different Gaussian widths and dephased the conditional qubit state. A signed moment bound with a hyperbolic cosine term replaced the eighth-degree polynomial. Running `python small_dual.py` and `python middle.py` verified the new ranges, with the tightest middle comparison at 180. The interval 13 through 179 remains outside the proof.
+
+## Fourth extension
+
+I shifted the errors along the scalar part of the compression and used separate symmetric and alternating output weights. SciPy supplied candidate coefficients for two cases at each size. A coarse three-term estimate of the decay exponent failed at n = 80. Retaining 18 terms in its positive series gave a sufficient rational lower bound. Running `python tilt.py` checked all 200 profiles for n = 80 through 179, including both the unrounded rational exponent bound and a faster run with downward rounding of that bound. The tightest certified ratio was below 0.99605 at n = 93. The remaining interval for this method is 13 through 79.
