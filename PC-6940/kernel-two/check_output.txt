@@ -21,4 +21,4 @@ All 140 sizes n=180..319 passed. Worst ratio at n=180 below 99592/100000.
 Independent polynomial integration at 18 test points passed.
 All 4680 sizes n=320..4999 passed.
 Positive transfer costs checked: 710059
-214 certificates for 73..179 passed. Worst ratio at n=74 below 99790/100000.
+228 certificates for 66..179 passed. Worst ratio at n=69 below 99971/100000.

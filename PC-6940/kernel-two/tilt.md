@@ -1,6 +1,6 @@
-# Shifting the transfer errors for 73 through 179
+# Shifting the transfer errors for 66 through 179
 
-We prove the same two-dimensional kernel formula at $73\le n\le179$. This supplement uses the notation of [the main proof](proof.md), the [transfer test](range-extension.md) and the [conditional dephasing estimate](middle.md). The latter estimate does not use the lower endpoint 180 in its proof. All frequency comparisons below are certified in [tilt.py](tilt.py) using [tilt.jsonl](tilt.jsonl).
+We prove the same two-dimensional kernel formula at $66\le n\le179$. This supplement uses the notation of [the main proof](proof.md), the [transfer test](range-extension.md) and the [conditional dephasing estimate](middle.md). The latter estimate does not use the lower endpoint 180 in its proof. All frequency comparisons below are certified in [tilt.py](tilt.py) using [tilt.jsonl](tilt.jsonl).
 
 ## 1. Splitting by the scalar part of the compression
 
@@ -52,6 +52,15 @@ by Cauchy–Schwarz. Pairs with no charged target cost nothing.
 
 Thus it suffices to control $\sum_i\langle z_i,W(H)z_i\rangle$ by the linear budget. This comparison uses no lower bound on the size of the defect.
 
+**Sharper paired estimate for 66 through 72.** On the positive sector of $C$ the map in the weighted norm interchanges two orthogonal spaces with scale factors $\sqrt{C_u}$ and $1/\sqrt{C_u}$. Its Hermitian part has norm at most $h=(\sqrt{C_u}+1/\sqrt{C_u})/2$, as follows by identifying the two spaces with the unitary involution $J$. The squared norm factor before division by the common charge denominator is therefore bounded by
+
+$$
+(1-A)(1+2t\sqrt A h+t^2 A C_u)
+\le 1+2t\sqrt A h-A(1-t^2 C_u).
+$$
+
+When $t^2 C_u<1$, the last expression is at most $1+t^2h^2/(1-t^2 C_u)$ by completing the square. Use the smaller of this and the previous denominator $1+t^2 C_u$. The negative sector needs only that the denominator be at least one.
+
 ## 3. Tail and recurrence details
 
 For n = 80 through 179 the profiles use $p=1+p_0/m$, $q=1+q_0/m$ and a parameter $k_0$ specifying a central alternating radius $2\sqrt{k_0m}$. The symmetric radius is five larger, accommodating both reflections used above. Outside these windows set the adjusted residuals to zero. To compensate, in each sector independently, let $T$ be the maximum positive part of the raw residual ($-L$ or $Q$ before adjustment) divided by $(x-b)^2/m$ on that tail, taking zero on an empty tail. Add $T\pi/(1-\pi)$ times $(x-b)^2/m$ on the central range, where $\pi$ bounds the tail probability after reweighting by $(x-b)^2$. This is the same mass comparison as [Section 4 of the range extension](range-extension.md). Adjustments precede the transfer, so they apply to $e_i,w$.
@@ -73,7 +82,7 @@ Use the first 18 nonnegative terms, capped at 20 and rounded down to twelve deci
 
 The last error bound retains the division by $m+j\ge m$ in the recurrence for the omitted terms. The rounding term remains one unit per step.
 
-**Smooth allowance at 73 through 79.** For these seven sizes we keep every frequency. Put $r=67/50$ and $c=(r^2+r^{-2})/2$. Let $N$ be an upper bound for $c^{m/2}$ obtained by multiplying $c^n$ by an upper enclosure of $\sqrt c$. At frequency $x$ add to the residual in its sector
+**Smooth allowance at 66 through 79.** For these fourteen sizes we keep every frequency. Put $r=67/50$ and $c=(r^2+r^{-2})/2$. Let $N$ be an upper bound for $c^{m/2}$ obtained by multiplying $c^n$ by an upper enclosure of $\sqrt c$. At frequency $x$ add to the residual in its sector
 
 $$
 \frac{\gamma(x-b)^2}{m}\left(1-\frac{r^x+r^{-x}}{4(m+1)N}\right).
@@ -82,6 +91,8 @@ $$
 The expectation of this addition is nonnegative for $\gamma\ge0$ by the same reweighted hyperbolic cosine bound at $t'=\log r$. This allows a negative adjustment at very large frequencies while charging the rest of the sector. For these rows the first profile integer divided by 10000 gives $\gamma$ in the alternating sector. The symmetric sector uses one twentieth of that value. The remaining three parameters are in hundredths and the fourteen coefficients are in ten-billionths.
 
 ## 4. Checking the cost
+
+For 66 through 68, use the same conditional dephasing argument as [middle.md, Section 3](middle.md), now with width squares $c_i n$ where $(c_1,c_2,c_3)=(9/5,29/10,37/10)$. Start each error bound at $z_i=\sqrt{c_i n}$ and update it successively by $z_i\gets\sqrt{z_i^2+4(n+z_i)/c_j}$ for $j>i$, as obtained by expanding the squared norm in that argument. The second moment is bounded by $4n+1+2(\sum_j 6/c_j+\sqrt{2\sum_i z_i^2})$. Each new square root is rounded upward to six decimal places.
 
 Each profile supplies fourteen nonnegative coefficients for the following functions, in order. Write $s$ for the swap sign, $g(x)=(x^3-(3m-2)x)/m$.
 
@@ -101,4 +112,4 @@ $$
 
 Both sides are piecewise linear, so the tests at $0,a_*/3,1/3$ suffice.
 
-The JSON lines store $n$, threshold in hundredths, then the small and large profiles. For n ≥ 80 the four profile parameters $k_0,t,p_0,q_0$ are in hundredths, followed by coefficients in billionths. Numerical optimization was used only to find candidates. To certify each one the script bounds the hyperbolic cosine from below by forty terms rounded down and the denominator exponential from above by a Taylor sum with a geometric tail. All 214 comparisons use rational arithmetic. The remaining interval of the two-dimensional kernel problem is $13\le n\le72$.
+The JSON lines store $n$, threshold in hundredths, then the small and large profiles. For n ≥ 80 the four profile parameters $k_0,t,p_0,q_0$ are in hundredths, followed by coefficients in billionths. Numerical optimization was used only to find candidates. To certify each one the script bounds the hyperbolic cosine from below by forty terms rounded down and the denominator exponential from above by a Taylor sum with a geometric tail. All 228 comparisons use rational arithmetic. The remaining interval of the two-dimensional kernel problem is $13\le n\le65$.

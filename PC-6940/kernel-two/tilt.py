@@ -27,6 +27,21 @@ def cosh_lower(y2):
     return Q(total,scale)
 
 
+def root_up(a):
+    return Q(isqrt((a*10**12)//1)+1,10**6)
+
+
+def refined_second(n):
+    widths = (Q(9,5),Q(29,10),Q(37,10))
+    final = []
+    for i, c in enumerate(widths):
+        z = root_up(n*c)
+        for u in widths[i+1:]:
+            z = root_up(z*z+4*(n+z)/u)
+        final.append(z)
+    return 4*n+1+2*(sum(6/c for c in widths)+root_up(2*sum(z*z for z in final)))
+
+
 def test(n, threshold, profile, small):
     m = 2*n+1
     data = base['differences'](m)
@@ -82,6 +97,8 @@ def test(n, threshold, profile, small):
             if small:
                 assert R[u] > 0 and R[2-u] > 0
                 c = max(R[u]/R[2-u],R[2-u]/R[u])
+                if n < 73 and t*t*c < 1:
+                    c = min(c,(2+c+1/c)/(4*(1-t*t*c)))
                 rs = R[u]/(1+t*t*c)
                 ra = R[-2-v]/(t*t)
                 assert ra > h
@@ -96,6 +113,8 @@ def test(n, threshold, profile, small):
     assert len(coeff) == 14 and min(coeff) >= 0
     theta = 1+Q(3*(m-3)*(m-4),2*(2*m-11))
     B2 = 2*m+Q(37,4)*Q(isqrt(n*10**6)+1,1000)+27
+    if n <= 68:
+        B2 = refined_second(n)
     cap = [3,B2/m,24*theta/m]+[2]*6+[0,4,4,3,24*theta/m]
     hyper = [(i,Q(i*i,4),exp_bounds(Q(i*i,4))[1])
              for i in range(2,8) if coeff[i+1]]
@@ -123,11 +142,11 @@ if __name__ == '__main__':
     if not __debug__:
         raise SystemExit('Assertions required.')
     records = [json.loads(line) for line in (here/'tilt.jsonl').read_text().splitlines()]
-    assert [row[0] for row in records] == list(range(73,180))
+    assert [row[0] for row in records] == list(range(66,180))
     values = []
     for n, raw, left, right in records:
         threshold = Q(raw,100)
         assert 0 < threshold < 1
         values.extend((test(n,threshold,r,side),n) for r,side in ((left,True),(right,False)))
     top, n = max(values)
-    print(f"{len(values)} certificates for 73..179 passed. Worst ratio at n={n} below {(top*100000)//1+1}/100000.")
+    print(f"{len(values)} certificates for 66..179 passed. Worst ratio at n={n} below {(top*100000)//1+1}/100000.")
