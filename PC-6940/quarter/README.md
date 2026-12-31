@@ -6,6 +6,8 @@ The [proof](proof.md) gives **M(n,k) ≤ 2n − 5 + 8k/2ⁿ** and classifies equ
 
 Run `python verify.py` in this directory with Python 3.10 or later. The [integer checks](verify.py) and [expected output](check_output.txt) illustrate the identities. The proof does not depend on extrapolating the tests.
 
+At n = 2, 3, 4 the quarter cutoff overlaps the known k = 1, 2, 4 results. At small k, also take the minimum with [k + 1](../proof.md) and the source paper's 2k − 1. The comparison in the proof concerns the source paper's fidelity bound alone.
+
 ## Research note
 
 The real structure used in the [three-qubit argument](../three-qubits/proof.md) suggested examining conjugation of every even Clifford degree. Positivity bounds the total squared norm in degrees congruent to two modulo four. Collecting the remaining nonnegative terms gives an exact formula for the deficit. At equality the difference of two orthogonal projections is a bivector, so the possible ranks follow from its signed sums.

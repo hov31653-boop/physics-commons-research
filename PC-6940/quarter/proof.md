@@ -14,6 +14,8 @@ M(n,2^{n-2})=2n-3=1+2\mu(n,2^{n-2})
 $$
 for every $n\ge2$. The half-dimension value was already obtained in the source paper. Bound (1) improves its fidelity bound $m-4+4k/d$ for $k<d/2$. The unrestricted conjecture remains open here.
 
+For $n=2,3,4$, the quarter cutoff is already covered by the cases $k=1,2,4$. The improvement over Eq. (5) does not imply improvement over Eq. (6), $2k-1$, or [the earlier bound](../proof.md) $k+1$. These can be stronger for small $k$.
+
 ## 1. Reduction and grading
 
 On a pure state with coefficient matrix $X$, the expectation is $w(X)=\operatorname{tr}(X^\dagger\Phi(X))$, where $\Phi(X)=\sum_{j=1}^m S_j X S_j$. The transpose on the second register gives this formula by vectorization. Require $\operatorname{rank}X\le k$ and $\|X\|_F=1$. Linearity gives the same supremum for mixtures. As in [the earlier singular-value reduction](../proof.md), write $X=\sum x_i u_i v_i^\dagger$ in singular value form. Cauchy–Schwarz on the arrays $\sqrt{x_i x_l}\langle u_i,S_j u_l\rangle$ and their counterparts with $v$ bounds $|w(X)|$ by the geometric mean of $w$ at the two positive matrices with eigenvalues $x_i$ and these respective eigenbases. It therefore suffices to optimize over positive semidefinite $D$.

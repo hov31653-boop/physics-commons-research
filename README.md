@@ -148,6 +148,8 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 
 ## PC-6940
 
+[One-eighth cutoff](PC-6940/eighth/README.md). A sharp second-moment inequality for sums of signs gives M(n,2ⁿ⁻³) = 2n − 5 for n ≥ 3 and characterizes positive optimizers.
+
 [Quarter-dimension cutoff](PC-6940/quarter/README.md). The bound M(n,k) ≤ 2n − 5 + 8k/2ⁿ is sharp exactly at one quarter and one half of the dimension.
 
 [Three-qubit rearrangement](PC-6940/three-qubits/README.md). A fixed-spectrum formula for every Schmidt number at n = 3 gives M(3,5) = 1 + √(10 + 2√17).

@@ -1,0 +1,3 @@
+5 global majorants passed on [0,16] and the tail.
+734 boxes passed. Minimum slack exceeds 61/1000000.
+Local fourth-moment estimate passed.

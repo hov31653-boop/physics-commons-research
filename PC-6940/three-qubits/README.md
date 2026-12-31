@@ -6,6 +6,10 @@ For each fixed list of eight Schmidt coefficients the [proof](proof.md) gives th
 
 Run `python verify.py` in this directory with Python 3.10 or later. The [standard-library checks](verify.py) have [recorded output](check_output.txt). They test the finite identities and examples. The full argument requires mathematical review.
 
+## Prior announcement
+
+The [review of #15808](https://github.com/OpenRSI-Foundation/physics-commons/issues/15808) identified Z. He's earlier [DataCite abstract, DOI 10.5281/zenodo.25068257](https://api.datacite.org/dois/10.5281/zenodo.25068257), registered on 10 December 2026. It states all eight thresholds, including k = 5, and outlines a fixed-spectrum proof. We credit that announcement. Our materials supply a detailed argument and explicit placement rule. We have only compared the public abstract.
+
 ## Research note
 
 The starting point was to ask when one can replace a coefficient matrix by a diagonal one while preserving its singular values. In dimension eight, the seven generators admit a common real structure after removing a factor of i. The skew part of a positive coefficient matrix then gives four planes. The complementary-plane identities lead to sign choices, and a partial-sum argument compares the four skew values with the four eigenvalue gaps. This explains the antipodal placement and supplies a proof of the three-qubit value reported numerically in [Goel et al., Table 1](https://arxiv.org/html/2608.02439v1).
