@@ -1,5 +1,7 @@
 # PC-6940 · Exact Pauli witness bounds for Schmidt numbers three and four
 
+**Three quarters and seven eighths.** [Two bounds above half dimension](three-quarters/README.md) give exact maxima 2n − 3 + 2√2 and 2n − 5 + 2√7 respectively.
+
 **One eighth of the dimension.** [A signed-sum concentration bound](eighth/README.md) gives M(n,2ⁿ⁻³) = 2n − 5 for n ≥ 3 and identifies all positive optimizers at this cutoff.
 
 **Follow-up.** [Two-dimensional kernel](kernel-two/README.md) treats a different family, k = 2ⁿ − 2, for every n ≥ 2.

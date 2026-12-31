@@ -148,6 +148,8 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 
 ## PC-6940
 
+[Above half dimension](PC-6940/three-quarters/README.md). Sharp cutoffs at 3·2ⁿ⁻² and 7·2ⁿ⁻³, with an improved upper bound for every 2ⁿ⁻¹ < k < 2ⁿ.
+
 [One-eighth cutoff](PC-6940/eighth/README.md). A sharp second-moment inequality for sums of signs gives M(n,2ⁿ⁻³) = 2n − 5 for n ≥ 3 and characterizes positive optimizers.
 
 [Quarter-dimension cutoff](PC-6940/quarter/README.md). The bound M(n,k) ≤ 2n − 5 + 8k/2ⁿ is sharp exactly at one quarter and one half of the dimension.
