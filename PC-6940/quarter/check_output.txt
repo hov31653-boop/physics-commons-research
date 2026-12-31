@@ -1,0 +1,2 @@
+Verified 38908 antiunitary sign tests for n=2..10.
+Deficit coefficients, equality multiplicities and all 18 subcubes passed.
