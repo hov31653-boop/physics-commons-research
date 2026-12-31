@@ -22,3 +22,4 @@ Independent polynomial integration at 18 test points passed.
 All 4680 sizes n=320..4999 passed.
 Positive transfer costs checked: 710059
 228 certificates for 66..179 passed. Worst ratio at n=69 below 99971/100000.
+200 interval certificates for 47..65 passed. Worst ratio at n=51 below 99972/100000.

@@ -104,6 +104,10 @@ $$
 
 For each unit rank-two vector the corresponding expectation bounds, except for swap, are $3$, $(2m+(37/4)\sqrt n+27)/m$, $24\theta/m$, six copies of $2$, then $4,4,3,24\theta/m$ after the swap slot. These follow from [the moment estimates](range-extension.md), [the refinement](middle.md) and the main proof. The triple argument for $\theta$ applies here verbatim since the intersection graph calculation needs only $m\ge5$ with $2m-11>0$.
 
+For clarity, the sharper first moment bound here follows directly from [the Gaussian inequality (1)](../proof.md). For a unit Schmidt vector $\sum_{i=1}^2 x_i u_i\otimes v_i$, apply Cauchy–Schwarz to the two arrays $\sqrt{x_i x_j}\langle u_i,S_k u_j\rangle$ and $\sqrt{x_i x_j}\langle v_i,S_k v_j\rangle$. For $U=\sum_i x_i u_i u_i^\dagger$ the first squared norm is at most $(\operatorname{tr}U)^2+\operatorname{tr}(U^2)\le3$, and likewise for the other array. Thus $|\langle H\rangle|\le3$.
+
+The second moment argument of [middle.md, §3](middle.md) works for each $n\ge2$. The three width squares $jn$ are positive, and the update inequality there uses only $n>0$. Substituting its norm bounds gives $4n+1+22+2\sqrt{64n/3}+2\sqrt{58/9}\le 2m+(37/4)\sqrt n+27$ independently of the certificate range. The refined widths above use the same update before its last simplification.
+
 Add the largest pointwise shortfall of the linear combination against $W$ to its cost, using zero as the placeholder bound for the swap slot. Call the result $E$ and the swap coefficient $c$. The true summed cost is at most $E\sum_i\|z_i\|^2+c\sum_i\langle z_i,Fz_i\rangle$. By (1), in the unshifted case it suffices that $E<\min(p+q,4q/3)$. In the shifted case set $G=t(2-t)E-ct^2$. The checker verifies $G\ge0$. Since $A(3-B)/B=3\lambda-A\ge\max(0,3\lambda-a_*)$, it suffices that
 
 $$
