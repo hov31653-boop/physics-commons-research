@@ -1,4 +1,20 @@
-# PC-6940 · Exact Pauli witness bounds for Schmidt numbers three and four
+# PC-6940 · Pauli witness bounds at fixed Schmidt number
+
+## All eighth fractions
+
+For d = 2ⁿ and n ≥ 3, the following proofs give M(n,k) = 1 + 2μ(n,k) at every internal multiple of d/8. Arbitrary k remains open. The status column is a submission snapshot, not an expert endorsement. Follow the issue links for updates.
+
+| k | Maximum | Proof | Review at submission of the five-eighth result |
+| --- | --- | --- | --- |
+| d/8 | 2n − 5 | [Second moment](eighth/proof.md) | [#16402](https://github.com/OpenRSI-Foundation/physics-commons/issues/16402) awaiting review |
+| 2d/8 | 2n − 3 | [Quarter](quarter/proof.md) | [#15810](https://github.com/OpenRSI-Foundation/physics-commons/issues/15810) AI-checked, B |
+| 3d/8 | 2n − 5 + 2√2 | [Shifted sums](three-eighths/proof.md) | [#16430](https://github.com/OpenRSI-Foundation/physics-commons/issues/16430) submitted |
+| 4d/8 | 2n − 1 | [Goel et al.](https://arxiv.org/html/2608.02439v1) | Source paper |
+| 5d/8 | 2n − 5 + √(10 + 2√17) | [Paired sums](five-eighths/proof.md) | This revision, proposed for review |
+| 6d/8 | 2n − 3 + 2√2 | [Reversed order](three-quarters/proof.md) | [#16408](https://github.com/OpenRSI-Foundation/physics-commons/issues/16408) awaiting review |
+| 7d/8 | 2n − 5 + 2√7 | [Kernel span](three-quarters/seven-eighths.md) | [#16408](https://github.com/OpenRSI-Foundation/physics-commons/issues/16408) awaiting review |
+
+## Other results and supporting arguments
 
 **Three eighths.** [A shifted signed-sum inequality](three-eighths/README.md) gives M(n,3·2ⁿ⁻³) = 2n − 5 + 2√2 for n ≥ 3.
 

@@ -1,0 +1,3 @@
+Quadratic comparisons passed for the large-coordinate case.
+151 rational mesh bounds passed. Interpolated slack exceeds 28/10000.
+The unbounded tail and cosine-product conditions hold.
