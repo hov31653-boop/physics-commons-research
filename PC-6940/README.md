@@ -1,6 +1,6 @@
 # PC-6940 · Exact Pauli witness bounds for Schmidt numbers three and four
 
-**Follow-up.** [Two-dimensional kernel](kernel-two/README.md) treats a different family, k = 2ⁿ − 2, for 2 ≤ n ≤ 12 and n ≥ 47.
+**Follow-up.** [Two-dimensional kernel](kernel-two/README.md) treats a different family, k = 2ⁿ − 2, for every n ≥ 2.
 
 Eric·zhou (hustibpe) · Partial result for expert review
 
