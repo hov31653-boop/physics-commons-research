@@ -148,6 +148,8 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 
 ## PC-6940
 
+[Three-qubit rearrangement](PC-6940/three-qubits/README.md). A fixed-spectrum formula for every Schmidt number at n = 3 gives M(3,5) = 1 + √(10 + 2√17).
+
 [Sharp Pauli witness bounds for Schmidt numbers three and four](PC-6940/README.md). The proposed maxima are 1 + 2√2 and 5 for every n ≥ 2. A fixed-k reduction bounds the number of qubits needed to test each remaining case.
 
 [Two-dimensional kernel](PC-6940/kernel-two/README.md). For k = 2ⁿ − 2 the proposed optimum is attained by deleting two adjacent cube vertices for every n ≥ 2.

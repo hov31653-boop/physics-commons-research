@@ -2,6 +2,8 @@
 
 **Follow-up.** [Two-dimensional kernel](kernel-two/README.md) treats a different family, k = 2ⁿ − 2, for every n ≥ 2.
 
+**Three qubits.** [Fixed-spectrum rearrangement](three-qubits/README.md) gives an explicit diagonal optimizer for every set of Schmidt coefficients when n = 3, including the cutoff k = 5.
+
 Eric·zhou (hustibpe) · Partial result for expert review
 
 For every register size n ≥ 2, the proposed proof gives **M(n,3) = 1 + 2√2** and **M(n,4) = 5** for the anticommuting Pauli witness. It also gives M(n,k) ≤ k+1 and proves stabilization at n ≥ ⌊k²/2⌋ for each fixed k ≥ 2. The general conjecture remains open.
