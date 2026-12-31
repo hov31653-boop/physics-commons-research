@@ -116,4 +116,6 @@ $$
 
 Both sides are piecewise linear, so the tests at $0,a_*/3,1/3$ suffice.
 
-The JSON lines store $n$, threshold in hundredths, then the small and large profiles. For n ≥ 80 the four profile parameters $k_0,t,p_0,q_0$ are in hundredths, followed by coefficients in billionths. Numerical optimization was used only to find candidates. To certify each one the script bounds the hyperbolic cosine from below by forty terms rounded down and the denominator exponential from above by a Taylor sum with a geometric tail. All 228 comparisons use rational arithmetic. The remaining interval of the two-dimensional kernel problem is $13\le n\le65$.
+The JSON lines store $n$, threshold in hundredths, then the small and large profiles. For n ≥ 80 the four profile parameters $k_0,t,p_0,q_0$ are in hundredths, followed by coefficients in billionths. Numerical optimization was used only to find candidates. To certify each one the script bounds the hyperbolic cosine from below by forty terms rounded down and the denominator exponential from above by a Taylor sum with a geometric tail. All 228 comparisons use rational arithmetic.
+
+The later [interval estimates](intervals.md) cover $47\le n\le65$ and the [joint certificates](joint.md) cover $13\le n\le46$. Together with the [other ranges](README.md) these complete the two-dimensional kernel case for every $n\ge2$.

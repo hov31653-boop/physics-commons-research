@@ -8,6 +8,8 @@ The kernel now has two orthogonal vectors. Their alternating tensor creates a se
 
 ## Verification
 
+[Xiao Huang's community review of #15793](https://github.com/OpenRSI-Foundation/physics-commons/issues/16428) confirms the 47–65 argument and reports reproducing all seven checks at that revision. The later 13–46 certificates are separate.
+
 [Main proof](proof.md) · [Extension for n = 6, 7, 8](finite-extension.md) · [Ranges 9–11 and 320–4999](range-extension.md) · [Ranges 12 and 180–319](middle.md) · [Range 13–46](joint.md) · [Range 47–65](intervals.md) · [Range 66–179](tilt.md) · [Exact checks](verify.py) · [Optional numerical tests](spot_check.py) · [Output](check_output.txt) · [Log](log.md)
 
 Run in this directory with Python 3.10 or later.
