@@ -148,6 +148,8 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 
 ## PC-6940
 
+[Four qubits at Schmidt number 13](PC-6940/four-thirteen/README.md). A three-dimensional kernel test retaining all Clifford degrees gives the exact value in an interval of width 10⁻¹².
+
 [All eighth fractions and review links](PC-6940/README.md). For d = 2ⁿ and n ≥ 3 the proofs now cover k = jd/8 for j = 1 through 7, including the [five-eighth threshold](PC-6940/five-eighths/README.md). The unrestricted conjecture remains open.
 
 [Three-eighth cutoff](PC-6940/three-eighths/README.md). Sharp threshold 2n − 5 + 2√2 at k = 3·2ⁿ⁻³ for all n ≥ 3.

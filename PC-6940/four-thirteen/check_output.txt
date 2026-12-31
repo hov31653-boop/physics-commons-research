@@ -1,0 +1,4 @@
+n=4, 560 columns, both constructions agree, G^2-4G-45I=0
+Secular signs and all 32 interval vertices passed.
+Leakage comparisons passed.
+All 560 graph deletions checked. Exactly 96 paths attain the top interval.
