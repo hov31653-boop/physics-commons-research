@@ -16,6 +16,8 @@ For d = 2ⁿ and n ≥ 3, the following proofs give M(n,k) = 1 + 2μ(n,k) at eve
 
 ## Other results and supporting arguments
 
+**Five qubits, k = 29.** [A skew-form contraction and a two-plane bound](five-twentynine/README.md) give M(5,29) ≈ 10.3983159490 and optimality of deleting a three-vertex path.
+
 **Four qubits, k = 13.** [A weighted test on a three-dimensional kernel](four-thirteen/README.md) gives M(4,13) ≈ 7.9965858391 and proves optimality of deleting a three-vertex path.
 
 **Three eighths.** [A shifted signed-sum inequality](three-eighths/README.md) gives M(n,3·2ⁿ⁻³) = 2n − 5 + 2√2 for n ≥ 3.

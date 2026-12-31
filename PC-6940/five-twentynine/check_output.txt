@@ -1,0 +1,4 @@
+All 4960 exterior columns and 32 contraction rows passed.
+Secular signs and 64 interval vertices passed.
+Leakage and comparison inequalities passed.
+Checked 10 deletion classes. Exactly 320 path deletions in the top interval.
