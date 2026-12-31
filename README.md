@@ -148,6 +148,8 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 
 ## PC-6940
 
+[Three-eighth cutoff](PC-6940/three-eighths/README.md). Sharp threshold 2n − 5 + 2√2 at k = 3·2ⁿ⁻³ for all n ≥ 3.
+
 [Above half dimension](PC-6940/three-quarters/README.md). Sharp cutoffs at 3·2ⁿ⁻² and 7·2ⁿ⁻³, with an improved upper bound for every 2ⁿ⁻¹ < k < 2ⁿ.
 
 [One-eighth cutoff](PC-6940/eighth/README.md). A sharp second-moment inequality for sums of signs gives M(n,2ⁿ⁻³) = 2n − 5 for n ≥ 3 and characterizes positive optimizers.

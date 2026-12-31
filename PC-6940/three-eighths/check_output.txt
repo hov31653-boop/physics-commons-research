@@ -1,0 +1,5 @@
+70 global majorants passed.
+Certified boxes by retained dimension: 600 441 752
+Boxes covered by local argument: 160
+All nonlocal margins exceed 1/100000.
+Fourth-moment allowance passed.
