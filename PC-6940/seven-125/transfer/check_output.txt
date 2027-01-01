@@ -1,0 +1,6 @@
+Swap signs and recurrence n=6..100, product counts through n=10 passed.
+n=6, three determinant identities and six list comparisons passed.
+n=7, three determinant identities and six list comparisons passed.
+n=8, three determinant identities and six list comparisons passed.
+n=9, three determinant identities and six list comparisons passed.
+n=10, three determinant identities and six list comparisons passed.
