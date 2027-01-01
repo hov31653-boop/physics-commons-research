@@ -16,6 +16,8 @@ For d = 2ⁿ and n ≥ 3, the following proofs give M(n,k) = 1 + 2μ(n,k) at eve
 
 ## Other results and supporting arguments
 
+**Eight qubits, k = 253.** [Weighted restrictions and a deficit estimate](eight-253/README.md) give M(8,253) ≈ 16.871919349066 and optimality of deleting a three-vertex path.
+
 **Seven qubits, k = 125.** [#17796](https://github.com/OpenRSI-Foundation/physics-commons/issues/17796) submitted for review. [Two half-dimensional restrictions and an exterior-power certificate](seven-125/README.md) give M(7,125) ≈ 14.783328135758 and optimality of deleting a three-vertex path.
 
 **General transfer.** [A comparison of two pairs of spectral weights](seven-125/transfer/README.md) holds for positive matrices of every rank when n ≥ 6. The supplement derives the exterior identity in all dimensions.

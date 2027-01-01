@@ -1,0 +1,11 @@
+Root signs and all 512 interval vertices passed.
+Ten rational certificates at 256 vertices and ten coordinates passed.
+h=2, size=1, representatives=1, both polynomials passed.
+h=3, size=4, representatives=2, both polynomials passed.
+h=4, size=13, representatives=3, both polynomials passed.
+h=5, size=40, representatives=4, both polynomials passed.
+h=6, size=121, representatives=6, both polynomials passed.
+h=7, size=364, representatives=7, both polynomials passed.
+h=8, size=1093, representatives=9, both polynomials passed.
+Block multiplicities cover 2763520 columns.
+Checked 32 deletion classes. Exactly 7168 path deletions in the top interval.

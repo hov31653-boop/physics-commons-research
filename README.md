@@ -148,6 +148,8 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 
 ## PC-6940
 
+[Eight qubits at Schmidt number 253](PC-6940/eight-253/README.md). Weighted restrictions, a fourth-moment estimate and two exterior polynomials give the optimal three-vertex deletion value.
+
 [Seven qubits at Schmidt number 125](PC-6940/seven-125/README.md). Two splittings into six-qubit spaces give a bound for alternating forms and a sharp value for this three-dimensional kernel.
 
 [Six qubits at Schmidt number 61](PC-6940/six-61/README.md). A joint overlap inequality controls the seven Clifford components in the shifted inverse and yields the sharp three-dimensional kernel bound.
