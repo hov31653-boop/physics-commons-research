@@ -24,6 +24,8 @@ python -I ../eighth/verify.py
 
 The [local checks](verify.py) use exact arithmetic for finite examples and algebraic identities. See [recorded output](check_output.txt). The first theorem is analytic. The second uses the [concentration lemma](../eighth/proof.md) from [#16402](https://github.com/OpenRSI-Foundation/physics-commons/issues/16402), whose [checker](../eighth/verify.py) and [output](../eighth/check_output.txt) are included at this same revision. Both arguments require mathematical review.
 
+At n = 3 the [fixed-spectrum formula](../three-qubits/proof.md) in [#15808](https://github.com/OpenRSI-Foundation/physics-commons/issues/15808) already gives both k = 6 and k = 7. Its extra subtracted minimum makes it at least as strong as the fixed-spectrum estimate (4) here. The [one-eighth lemma](../eighth/proof.md) used for the seven-eighth result has since been accepted as AI-checked in [#16402](https://github.com/OpenRSI-Foundation/physics-commons/issues/16402).
+
 ## Research note
 
 The [quarter-dimension method](../quarter/proof.md) bounds an overlap of positive matrices by zero. Above half dimension, ordering the eigenvalues in reverse gives a stronger estimate and a two-variable optimization. To reach the second threshold we split matrix space using the span of the kernel and its antiunitary image. A weighted Cauchy–Schwarz inequality applies the earlier sign-sum lemma on that span. The trace estimate retains its actual dimension to cover intersecting kernels.

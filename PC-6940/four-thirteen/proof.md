@@ -10,6 +10,8 @@ M(4,13)=1+2\mu(4,13)=9-y,\qquad 1.003414160877<y<1.003414160878.
 $$
 Here $M$ is the maximum at Schmidt number at most 13 and $\mu$ the largest induced adjacency radius on 13 vertices of the four-cube. Section 3 defines $y$ exactly. Deleting a path on three vertices attains the optimum. This gives the quantum upper bound for the graph value listed as 7.9966 in the source. Other register sizes with three-dimensional kernel remain open in this work.
 
+The [earlier estimate (1)](../three-quarters/proof.md) from [#16408](https://github.com/OpenRSI-Foundation/physics-commons/issues/16408) at $\rho=3/16$ gives approximately 8.089454, compared with 7.996586 here.
+
 We retain all five Clifford components of the inverse operator in the kernel method. A uniform test on the kernel is insufficient even on the optimal path. The needed correction downweights one direction. A calculation on the third exterior power locates a suitable direction for an arbitrary kernel.
 
 ## 2. The inverse operator with every degree retained

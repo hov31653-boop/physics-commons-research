@@ -6,19 +6,19 @@ For d = 2ⁿ and n ≥ 3, the following proofs give M(n,k) = 1 + 2μ(n,k) at eve
 
 | k | Maximum | Proof | Physics Commons status |
 | --- | --- | --- | --- |
-| d/8 | 2n − 5 | [Second moment](eighth/proof.md) | [#16402](https://github.com/OpenRSI-Foundation/physics-commons/issues/16402) accepted, AI-checked |
+| d/8 | 2n − 5 | [Second moment](eighth/proof.md) | [#16402](https://github.com/OpenRSI-Foundation/physics-commons/issues/16402) accepted, AI-checked, B |
 | 2d/8 | 2n − 3 | [Quarter](quarter/proof.md) | [#15810](https://github.com/OpenRSI-Foundation/physics-commons/issues/15810) AI-checked, B |
-| 3d/8 | 2n − 5 + 2√2 | [Shifted sums](three-eighths/proof.md) | [#16430](https://github.com/OpenRSI-Foundation/physics-commons/issues/16430) accepted, AI-checked |
+| 3d/8 | 2n − 5 + 2√2 | [Shifted sums](three-eighths/proof.md) | [#16430](https://github.com/OpenRSI-Foundation/physics-commons/issues/16430) accepted, AI-checked, B |
 | 4d/8 | 2n − 1 | [Goel et al.](https://arxiv.org/html/2608.02439v1) | Source paper |
-| 5d/8 | 2n − 5 + √(10 + 2√17) | [Paired sums](five-eighths/proof.md) | [#16441](https://github.com/OpenRSI-Foundation/physics-commons/issues/16441) accepted, AI-checked |
-| 6d/8 | 2n − 3 + 2√2 | [Reversed order](three-quarters/proof.md) | [#16408](https://github.com/OpenRSI-Foundation/physics-commons/issues/16408) accepted, AI-checked |
-| 7d/8 | 2n − 5 + 2√7 | [Kernel span](three-quarters/seven-eighths.md) | [#16408](https://github.com/OpenRSI-Foundation/physics-commons/issues/16408) accepted, AI-checked |
+| 5d/8 | 2n − 5 + √(10 + 2√17) | [Paired sums](five-eighths/proof.md) | [#16441](https://github.com/OpenRSI-Foundation/physics-commons/issues/16441) accepted, AI-checked, B |
+| 6d/8 | 2n − 3 + 2√2 | [Reversed order](three-quarters/proof.md) | [#16408](https://github.com/OpenRSI-Foundation/physics-commons/issues/16408) accepted, AI-checked, B |
+| 7d/8 | 2n − 5 + 2√7 | [Kernel span](three-quarters/seven-eighths.md) | [#16408](https://github.com/OpenRSI-Foundation/physics-commons/issues/16408) accepted, AI-checked, B |
 
 ## Other results and supporting arguments
 
-**Five qubits, k = 29.** [A skew-form contraction and a two-plane bound](five-twentynine/README.md) give M(5,29) ≈ 10.3983159490 and optimality of deleting a three-vertex path.
+**Five qubits, k = 29.** [#16678](https://github.com/OpenRSI-Foundation/physics-commons/issues/16678) was accepted as AI-checked, B. [A skew-form contraction and a two-plane bound](five-twentynine/README.md) give M(5,29) ≈ 10.3983159490 and optimality of deleting a three-vertex path.
 
-**Four qubits, k = 13.** [A weighted test on a three-dimensional kernel](four-thirteen/README.md) gives M(4,13) ≈ 7.9965858391 and proves optimality of deleting a three-vertex path.
+**Four qubits, k = 13.** [#16644](https://github.com/OpenRSI-Foundation/physics-commons/issues/16644) was accepted as AI-checked, B. [A weighted test on a three-dimensional kernel](four-thirteen/README.md) gives M(4,13) ≈ 7.9965858391 and proves optimality of deleting a three-vertex path.
 
 **Three eighths.** [A shifted signed-sum inequality](three-eighths/README.md) gives M(n,3·2ⁿ⁻³) = 2n − 5 + 2√2 for n ≥ 3.
 

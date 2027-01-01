@@ -11,6 +11,8 @@ M(5,29)=1+2\mu(5,29)=11-y,\qquad
 $$
 Here $M$ is the maximum over Schmidt number at most 29, and $\mu$ the largest induced adjacency radius on 29 vertices of the five-cube. The exact equation is in Section 2. The optimal deletion is a path of three vertices.
 
+The [previous upper bound, Eq. (5)](../three-quarters/seven-eighths.md) in [#16408](https://github.com/OpenRSI-Foundation/physics-commons/issues/16408) gives approximately 10.46221 at $\rho=3/32$. The present result lowers it to 10.3983159490 to ten decimal places.
+
 This extends the [weighted kernel method for four qubits](../four-thirteen/proof.md). Two obstacles arise in dimension 32. The polynomial on the exterior cube acquires an extra term. Also the compressed operator used for the four-qubit case has a different sign structure. Both corrections are controlled using the skew form defined by the antiunitary.
 
 ## 2. Keeping all six components of the inverse
@@ -21,7 +23,14 @@ For a pure coefficient matrix $X$ of rank at most 29 let $P$ project onto any th
 $$
 F(D)=32\langle D,(\mathcal L-yI_{\rm op})^{-1}D\rangle\le0.
 $$
-Indeed $\langle D,X\rangle=0$. Only the scalar component has negative shifted eigenvalue, so weighted Cauchy–Schwarz on the others gives $\langle X,\mathcal L X\rangle\ge y\|X\|_F^2$. The transpose on the second register gives the witness $\langle X,\Phi(X)\rangle$ for normalized $X$. Mixtures follow by linearity.
+Indeed $\langle D,X\rangle=0$. Write $D_j,X_j$ for the degree-$2j$ projections. As the scalar space is one-dimensional, weighted Cauchy–Schwarz gives
+$
+\|D_0\|_F^2\|X_0\|_F^2
+=\left|\sum_{j>0}\langle D_j,X_j\rangle\right|^2
+\le\left(\sum_{j>0}\frac{\|D_j\|_F^2}{4j-y}\right)
+\left(\sum_{j>0}(4j-y)\|X_j\|_F^2\right).
+$
+The first factor is at most $\|D_0\|_F^2/y$ by the assumed sign. Cancelling the nonzero scalar norm gives $\langle X,\mathcal L X\rangle\ge y\|X\|_F^2$. The transpose on the second register gives the witness $\langle X,\Phi(X)\rangle$ for normalized $X$. Mixtures follow by linearity.
 
 Use the invariants
 $$
@@ -109,7 +118,13 @@ For the unit determinant $\psi$ of $P$, $\|C\psi\|^2=q/2$ and $\langle G\rangle_
 $$
 \|(G+5I)\psi\|^2=7\epsilon+6q/5.
 $$
-As in [the four-qubit proof, Section 4](../four-thirteen/proof.md), the single replacements give the entries of $(I-P)(B-\Phi(P))P$. Their squared sum cannot exceed the last display.
+As in [the four-qubit proof, Section 4](../four-thirteen/proof.md), the single replacements give the entries of $(I-P)(B-\Phi(P))P$. Explicitly, for an orthonormal basis $v_1,v_2,v_3$ of the range, replace $v_j$ in place by a vector $w$ from an orthonormal basis of the orthogonal complement. In the resulting determinant the coefficient of $(G+5I)\psi$ is
+$
+\sum_{i,l}\left(\langle w,S_i v_j\rangle\langle v_l,S_i v_l\rangle
+-\langle w,S_i v_l\rangle\langle v_l,S_i v_j\rangle\right)
+=\langle w,(B-\Phi(P))v_j\rangle.
+$
+Only terms acting on the replaced orbital and one other orbital survive in the determinant expansion, once in direct order and once exchanged with a minus sign. The summand at $l=j$ cancels. The replacements are orthonormal, so the sum of squared coefficients is at most $7\epsilon+6q/5$.
 
 Write $A=(I-P)BP$, $Z=(I-P)D_0(P)P$. The single-replacement block is $2A+Z$. There is an exact cancellation
 $$
