@@ -148,6 +148,8 @@ An explicit finite polynomial optimization for each fixed dimension and motif si
 
 ## PC-6940
 
+[Six qubits at Schmidt number 61](PC-6940/six-61/README.md). A joint overlap inequality controls the seven Clifford components in the shifted inverse and yields the sharp three-dimensional kernel bound.
+
 [Five qubits at Schmidt number 29](PC-6940/five-twentynine/README.md). The weighted kernel method extends to six Clifford components with a correction on the third exterior power.
 
 [Four qubits at Schmidt number 13](PC-6940/four-thirteen/README.md). A three-dimensional kernel test retaining all Clifford degrees gives the exact value in an interval of width 10⁻¹².

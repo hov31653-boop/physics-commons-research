@@ -1,0 +1,6 @@
+Secular signs and all 128 interval vertices passed.
+Leakage and comparison inequalities passed.
+Alternating spectral residuals and 6 sample pairs passed.
+Checked 16 deletion classes. Exactly 960 path deletions in the top interval.
+All 41664 exterior columns and 896 contraction rows passed.
+M(M-70I)(M-103I)=0 on every column.
