@@ -16,7 +16,9 @@ For d = 2ⁿ and n ≥ 3, the following proofs give M(n,k) = 1 + 2μ(n,k) at eve
 
 ## Other results and supporting arguments
 
-**Six qubits, k = 61.** [Two alternating contractions and a joint overlap bound](six-61/README.md) give M(6,61) ≈ 12.637712939681 and optimality of deleting a three-vertex path.
+**Seven qubits, k = 125.** [Two half-dimensional restrictions and an exterior-power certificate](seven-125/README.md) give M(7,125) ≈ 14.783328135758 and optimality of deleting a three-vertex path.
+
+**Six qubits, k = 61.** [#17793](https://github.com/OpenRSI-Foundation/physics-commons/issues/17793) submitted for review. [Two alternating contractions and a joint overlap bound](six-61/README.md) give M(6,61) ≈ 12.637712939681 and optimality of deleting a three-vertex path.
 
 **Five qubits, k = 29.** [#16678](https://github.com/OpenRSI-Foundation/physics-commons/issues/16678) was accepted as AI-checked, B. [A skew-form contraction and a two-plane bound](five-twentynine/README.md) give M(5,29) ≈ 10.3983159490 and optimality of deleting a three-vertex path.
 
